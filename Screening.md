@@ -65,6 +65,15 @@ Außer in Stichproben-Stufen wie dem Pilot lässt sich eine Stufe erst schließe
 
 Die Leitung kann eine Stufe in Teilmengen aufteilen (zufällig mit Seed, nach Titel, Autor, Jahr oder Position) und Personen zuweisen. Eine Teilmenge bestimmt nur, was dir angeboten wird; eine Stimme außerhalb bleibt gültig.
 
+## Relevanzsortierung
+
+Die Leitung kann auf der Seite einer Screening-Stufe die **Relevanzsortierung** einschalten. Dann zeigt die Liste beim Screening zuerst, was nach den bisherigen Entscheidungen am ehesten relevant aussieht; „Nächster Eintrag“ folgt dieser Reihenfolge. Das Verfahren entspricht dem Standardmodell von ASReview (ELAS u4): Aus Titel und Abstract lernt eine lineare SVM nach jeder Entscheidung neu. Vor dem ersten Ein- und Ausschluss sortieren die Schlagwörter für den Einschluss samt Synonymen aus dem Begriffsverzeichnis.
+
+- **Sie schließt nichts aus.** Jeder Eintrag bleibt in der Liste und braucht wie sonst seine Stimmen.
+- **Verblindet** lernt die Sortierung jeder Person nur aus deren eigenen Stimmen; sie verrät nichts über die anderen.
+- **Aufhören:** Unter „Relevanzsortierung“ steht, wie viele relevante Einträge mit 95 % Konfidenz mindestens gefunden sind (Test nach Callaghan & Müller-Hansen 2020). Ausschlüsse in Folge sind nur ein Hinweis. Ob vorzeitig aufgehört wird, entscheidet die Leitung.
+- Der **Methodentext** nennt Verfahren, Werte und Seed.
+
 ## Pilot
 
 Der Pilot ist eine Stichprobe. Sein Gate verlangt eine Mindestübereinstimmung (in der JBI-Vorlage 75 %). Wird sie verfehlt: Kriterien schärfen, neue Version veröffentlichen, weitere Runde mit neuer Stichprobe öffnen.
