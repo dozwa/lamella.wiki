@@ -31,7 +31,8 @@ Die Tabelle zeigt je Quelle den Stand: offen, extrahiert, Konflikt, nachzutragen
 Links der Volltext, rechts das Formular.
 
 - **Aus dem Volltext übernehmen:** Text markieren und in das zuletzt gewählte Feld übernehmen. Das Feld merkt sich die Seite; „S. n ↗“ springt später dorthin zurück.
-- **„Fertig melden und weiter“** schließt deine Eingabe für diese Quelle ab. Fehlende Pflichtfelder nennt die Seite darüber.
+- **Speichern geht von selbst:** Jedes Feld wird gespeichert, sobald du es verlässt. Du kannst jederzeit aufhören, mit „Weiter“ zur nächsten Quelle gehen und später zurückkommen; nichts geht verloren.
+- **„Fertig melden und weiter“** sagt nur, dass deine Eingabe für diese Quelle vollständig ist. Fehlende Pflichtfelder nennt die Seite darüber. Auch danach lässt sich noch ändern.
 - **Fokus** (`F`) blendet alles außer Volltext und Formular aus.
 
 ## Abgleichen
