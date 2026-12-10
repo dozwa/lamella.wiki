@@ -74,6 +74,11 @@ Die Leitung kann auf der Seite einer Screening-Stufe die **Relevanzsortierung** 
 - **Aufhören:** Unter „Relevanzsortierung“ steht, wie viele relevante Einträge mit 95 % Konfidenz mindestens gefunden sind (Test nach Callaghan & Müller-Hansen 2020). Ausschlüsse in Folge sind nur ein Hinweis. Ob vorzeitig aufgehört wird, entscheidet die Leitung.
 - Der **Methodentext** nennt Verfahren, Werte und Seed.
 
+Zwei Verfahren stehen zur Wahl:
+
+- **klassisch (Wörter):** wie oben, schnell und ohne KI.
+- **semantisch (Wörter und Bedeutung):** zusätzlich Bedeutungsvektoren eines Modells (wie ASReview ELAS h5), damit auch anders formulierte, passende Einträge nach vorn rücken. Jede Person berechnet die Vektoren einmal mit „Berechnen“ über ihren KI-Zugang aus den Einstellungen, am besten ein lokales Ollama: `ollama pull mxbai-embed-large`. Dabei gehen Titel und Abstract an diesen Zugang; die Vektoren bleiben auf dem Rechner. Bis alle berechnet sind, sortiert die Liste klassisch. Schaltet die Leitung KI-Funktionen für das Review aus, gibt es dieses Verfahren nicht.
+
 ## Pilot
 
 Der Pilot ist eine Stichprobe. Sein Gate verlangt eine Mindestübereinstimmung (in der JBI-Vorlage 75 %). Wird sie verfehlt: Kriterien schärfen, neue Version veröffentlichen, weitere Runde mit neuer Stichprobe öffnen.
