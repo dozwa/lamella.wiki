@@ -67,7 +67,7 @@ Die Leitung kann eine Stufe in Teilmengen aufteilen (zufällig mit Seed, nach Ti
 
 ## Relevanzsortierung
 
-Die Leitung kann auf der Seite einer Screening-Stufe die **Relevanzsortierung** einschalten. Dann zeigt die Liste beim Screening zuerst, was nach den bisherigen Entscheidungen am ehesten relevant aussieht; „Nächster Eintrag“ folgt dieser Reihenfolge. Das Verfahren entspricht dem Standardmodell von ASReview (ELAS u4): Aus Titel und Abstract lernt eine lineare SVM nach jeder Entscheidung neu. Vor dem ersten Ein- und Ausschluss sortieren die Schlagwörter für den Einschluss samt Synonymen aus dem Begriffsverzeichnis.
+Die Leitung kann auf der Seite einer Screening-Stufe die **Relevanzsortierung** einschalten. Dann zeigt die Liste beim Screening zuerst, was nach den bisherigen Entscheidungen am ehesten relevant aussieht; „Nächster Eintrag“ folgt dieser Reihenfolge. Das Verfahren entspricht dem Standardmodell von ASReview (ELAS u5): Aus Titel und Abstract lernt eine lineare SVM nach jeder Entscheidung neu. Vor dem ersten Ein- und Ausschluss sortieren die Schlagwörter für den Einschluss samt Synonymen aus dem Begriffsverzeichnis.
 
 - **Sie schließt nichts aus.** Jeder Eintrag bleibt in der Liste und braucht wie sonst seine Stimmen.
 - **Verblindet** lernt die Sortierung jeder Person nur aus deren eigenen Stimmen; sie verrät nichts über die anderen.
@@ -78,6 +78,7 @@ Zwei Verfahren stehen zur Wahl:
 
 - **klassisch (Wörter):** wie oben, schnell und ohne KI.
 - **semantisch (Wörter und Bedeutung):** zusätzlich Bedeutungsvektoren eines Modells (wie ASReview ELAS h5), damit auch anders formulierte, passende Einträge nach vorn rücken. Jede Person berechnet die Vektoren einmal mit „Berechnen“ über ihren KI-Zugang aus den Einstellungen, am besten ein lokales Ollama: `ollama pull mxbai-embed-large`. Dabei gehen Titel und Abstract an diesen Zugang; die Vektoren bleiben auf dem Rechner. Bis alle berechnet sind, sortiert die Liste klassisch. Schaltet die Leitung KI-Funktionen für das Review aus, gibt es dieses Verfahren nicht.
+- **KI-Vorwissen (Wörter und Bewertung durch die KI):** Die Leitung lässt mit „Bewerten lassen“ jeden Eintrag einmal von ihrer KI nach Titel, Abstract und Kriterien bewerten (0 bis 19, lokal etwa ein bis sechs Sekunden je Eintrag). Die Zahlen stehen im Log und gehen mit dem Paket an alle. Sie ordnen die Liste, bis der erste Eintrag eingeschlossen ist; danach lernt die Sortierung wie „klassisch“. Hilfreich ist das vor allem am Anfang, wenn noch nichts eingeschlossen ist. Eine Bewertung ist nie eine Stimme.
 
 ## Pilot
 
