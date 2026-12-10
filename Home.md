@@ -1,0 +1,51 @@
+<p align="center"><img src="images/lamella-logo.jpg" alt="Lamella" width="420"></p>
+
+Lamella ist eine Mac-App für das Screening und die Extraktion in Scoping Reviews und Systematic Reviews. Dieses Handbuch beschreibt die Bedienung. Es gilt für Version 0.3.
+
+> **Kurz gesagt**
+> - **Kein Server, kein Konto.** Jede Person hat die App und eine eigene Kopie des Reviews. Entscheidungen reisen als Dateien oder über einen gemeinsamen Ordner.
+> - **Jede Entscheidung ist signiert** und lässt sich nachträglich nicht ändern, nur durch eine neue ersetzen.
+> - **Der Ablauf kommt aus einer Vorlage** (JBI Scoping Review, Systematic Review, Rapid Review und weitere). Eine Station öffnet sich erst, wenn die vorige ihre Prüfung besteht.
+> - Neu hier? Erst [[Installieren und erster Start|Installieren-und-erster-Start]], dann ein Beispiel-Review anlegen.
+
+![Die Übersicht mit den eigenen Reviews](images/uebersicht.png)
+
+## Was möchtest du tun?
+
+| Ich möchte … | Seite |
+|---|---|
+| die App installieren und meine Identität anlegen | [[Installieren und erster Start|Installieren-und-erster-Start]] |
+| ein Review anlegen und einrichten | [[Ein Review einrichten|Ein-Review-einrichten]] |
+| die Suche festhalten, Treffer einlesen, Dubletten klären | [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]] |
+| Titel und Abstracts oder Volltexte screenen | [[Screening|Screening]] |
+| Volltexte zuordnen und darin markieren | [[Volltexte|Volltexte]] |
+| Daten extrahieren oder Studien bewerten | [[Extraktion und Bewertung|Extraktion-und-Bewertung]] |
+| mit anderen zusammenarbeiten | [[Im Team arbeiten|Im-Team-arbeiten]] |
+| eine KI vorschlagen lassen | [[KI einrichten und nutzen|KI-einrichten-und-nutzen]] |
+| Flussdiagramm, Methodentext und Tabellen ausgeben | [[Bericht, Registrierung und Reproduktionspaket|Bericht-Registrierung-und-Reproduktionspaket]] |
+| belegen, dass nichts verändert wurde | [[Nachweis|Nachweis]] |
+| wissen, was die App wohin sendet | [[Datenschutz|Datenschutz]] |
+| einen Fehler melden | [[Fragen und Fehler|Fragen-und-Fehler]] |
+
+## So läuft ein Review
+
+```mermaid
+flowchart LR
+    A["Einrichten<br/>Vorlage, Regeln, Team, Kriterien"] --> B["Suche und Import"]
+    B --> C["Pilot"]
+    C --> D["Titel/Abstract"]
+    D --> E["Volltexte"]
+    E --> F["Extraktion<br/>und Bewertung"]
+    F --> G["Bericht"]
+```
+
+Die Methode selbst (was JBI, Cochrane oder PRISMA an einer Stelle verlangen) erklärt die App: das „?“ oben rechts auf jeder Seite eines Reviews und der Bereich „Leitlinie“. Dieses Handbuch erklärt nur die Bedienung.
+
+## Rollen
+
+| Rolle | Darf |
+|---|---|
+| Leitung | alles: einrichten, Stufen öffnen und schließen, Konflikte klären, Pakete verteilen |
+| Admin | verwaltet das Review mit der Leitung |
+| Reviewer | abstimmen, extrahieren, markieren |
+| Lesend | ansehen |

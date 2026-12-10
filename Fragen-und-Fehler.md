@@ -1,0 +1,48 @@
+# Fragen und Fehler
+
+## Häufige Fragen
+
+**macOS sagt, die App könne nicht geöffnet werden.**
+Die App ist noch nicht signiert. Gib sie frei unter Systemeinstellungen → Datenschutz & Sicherheit → „Dennoch öffnen“.
+
+**macOS fragt nach meinem Passwort.**
+Die App liest deinen Schlüssel aus dem Schlüsselbund. Mit „Immer erlauben“ fragt macOS nicht wieder.
+
+**Eine Station ist gesperrt.**
+Eine frühere Station hat ihre Prüfung noch nicht bestanden. Unter „Ablauf“ steht an der gesperrten Station, worauf sie wartet.
+
+**Ich sehe die Stimmen der anderen nicht.**
+Die Stufe ist verblindet. Die Leitung entblindet sie, wenn alle fertig sind; danach brauchst du ein neues Paket oder einen Abgleich.
+
+**Meine Stimmen kommen bei der Leitung nicht an.**
+Du musst eine Rückmeldung speichern und schicken, oder im gemeinsamen Ordner abgleichen. Die Leitung muss sie einlesen.
+
+**Beim Einlesen wurden Ereignisse abgelehnt.**
+Der Bericht nach dem Einlesen nennt je Ereignis den Grund. Häufig: Die Stufe war schon geschlossen, oder ein früheres Ereignis derselben Person fehlt. Im zweiten Fall hilft eine neue, vollständige Rückmeldung.
+
+**Kann ich auf zwei Macs arbeiten?**
+Nicht gleichzeitig unter derselben Identität. Für einen Umzug: Identität sichern, auf dem neuen Mac wiederherstellen, den Datenordner kopieren, den alten Mac nicht weiter benutzen.
+
+**Kann ich eine Entscheidung löschen?**
+Nein. Du kannst sie durch eine neue ersetzen, solange die Stufe offen ist. Die frühere bleibt im Log.
+
+**Gibt es Lamella für Windows oder Linux?**
+Nein, nur für den Mac. Das Prüfwerkzeug gibt es für alle drei Systeme.
+
+**Rechnet Lamella eine Meta-Analyse?**
+Nein. Die extrahierten Werte gibst du als CSV aus und rechnest in R oder einem anderen Programm weiter.
+
+## Grenzen
+
+- Die App ist eine frühe Version und noch nicht signiert.
+- Sie sucht nicht selbst in Datenbanken.
+- Sie schreibt nichts nach Zotero.
+- Updates installierst du von Hand von der Releases-Seite.
+
+## Einen Fehler melden
+
+**„Fehler melden“** in der Seitenleiste stellt ein paar Fragen und öffnet dann einen Entwurf im Mailprogramm oder ein ausgefülltes Issue auf GitHub. Abgeschickt wird erst dort, von dir. Die Meldung enthält, was du schreibst, die Version von App und macOS und die Seite, auf der du warst, ohne Kennungen von Reviews.
+
+Füge keine Review-Dateien an ein öffentliches Issue an: Sie enthalten Namen und Entscheidungen.
+
+Direkt: [Issues auf GitHub](https://github.com/dozwa/lamella/issues)

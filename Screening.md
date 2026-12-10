@@ -1,0 +1,70 @@
+# Screening
+
+> **Kurz gesagt**
+> - Die Leitung öffnet eine **Stufe**. Ihre Regeln stehen danach fest.
+> - Du entscheidest mit **I** (Include), **E** (Exclude) oder **M** (Maybe); den Ausschlussgrund wählst du mit **1** bis **9**.
+> - Solange eine Stufe **verblindet** ist, siehst du nur deine eigenen Stimmen.
+
+## Die Seite einer Stufe
+
+![Die Seite einer Screening-Stufe](images/stufe.png)
+
+Die Seite zeigt deinen Fortschritt, die Verteilung der Entscheidungen und, sobald die Stufe entblindet ist, die Übereinstimmung mit Konfidenzintervall (Prozent, Cohens Kappa mit PABAK, Fleiss, Krippendorffs Alpha).
+
+Knöpfe der Leitung:
+
+| Knopf | Wirkung |
+|---|---|
+| Entblinden | alle sehen alle Stimmen; Konflikte werden sichtbar |
+| Regeln ändern | Auswahlregel, Stimmen, Konfliktregel und Prüfung einer offenen Runde ändern, mit Begründung |
+| Schließen | wertet das Gate der Station aus. Danach lässt sich nichts mehr klären. |
+| CSV, JSON | Entscheidungen der Stufe ausgeben (nicht, solange sie verblindet ist) |
+
+## Screenen
+
+![Die Screening-Seite mit Liste, Eintrag und Kriterien](images/screening.png)
+
+Links die Liste, in der Mitte der Eintrag, rechts die Kriterien der Stufe.
+
+| Taste | Wirkung |
+|---|---|
+| `I` | Include |
+| `E` | Exclude |
+| `M` | Maybe (wenn die Stufe es erlaubt) |
+| `1` bis `9` | Ausschlussgrund |
+| `A` | KI-Vorschlag anfordern (wenn eingerichtet) |
+| `F` | Fokusmodus: nur der Eintrag, Vollbild |
+| `Esc` | Fokusmodus verlassen |
+
+Die Buchstaben lassen sich in den Einstellungen ändern; die Ziffern und `Esc` sind fest.
+
+- **Ausschlussgrund:** Verlangt die Stufe einen Grund (etwa im Volltext-Screening), braucht jeder Ausschluss genau einen Hauptgrund.
+- **Zur Klärung:** markiert einen Eintrag, den du nicht entscheiden kannst.
+- **Eine Stimme ändern:** einfach neu entscheiden, solange die Stufe offen ist. Die frühere Stimme bleibt im Log, es gilt die letzte.
+- **Liste filtern:** nach Entscheidung, Schlagwort, Suchtext, Reihenfolge und Teilmenge. Solange die Stufe verblindet ist, sind die Filter für Konflikte und fremde Stimmen gesperrt.
+
+## Konflikte klären
+
+Nach dem Entblinden zeigt der Filter „Konflikt“ die Einträge mit widersprüchlichen Stimmen. Wie sie gelöst werden, legt die Konfliktregel fest:
+
+- **Diskussion:** Eine Person, die abgestimmt hat, hält das Ergebnis als Konsens fest.
+- **Dritte Person:** Jemand, der zu diesem Eintrag nicht abgestimmt hat, entscheidet.
+- **Entscheid der Leitung:** für einen einzelnen Eintrag, immer mit Begründung.
+
+Außer in Stichproben-Stufen wie dem Pilot lässt sich eine Stufe erst schließen, wenn kein Konflikt mehr offen ist.
+
+## Auswahlregeln
+
+| Regel | Bedeutung |
+|---|---|
+| einstimmig | alle Stimmen müssen übereinstimmen, sonst Konflikt |
+| liberal | ein Include genügt |
+| eine Person mit Prüfung | eine Person entscheidet; eine zweite prüft eine festgelegte Menge, in der Regel die Ausschlüsse |
+
+## Teilmengen
+
+Die Leitung kann eine Stufe in Teilmengen aufteilen (zufällig mit Seed, nach Titel, Autor, Jahr oder Position) und Personen zuweisen. Eine Teilmenge bestimmt nur, was dir angeboten wird; eine Stimme außerhalb bleibt gültig.
+
+## Pilot
+
+Der Pilot ist eine Stichprobe. Sein Gate verlangt eine Mindestübereinstimmung (in der JBI-Vorlage 75 %). Wird sie verfehlt: Kriterien schärfen, neue Version veröffentlichen, weitere Runde mit neuer Stichprobe öffnen.

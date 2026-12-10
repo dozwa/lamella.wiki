@@ -1,0 +1,56 @@
+# Ein Review einrichten
+
+> **Kurz gesagt**
+> - „Review anlegen …“ fragt nur nach Titel und Review-Typ. Danach führt der **Einrichtungsassistent** durch alles Weitere.
+> - Jeder Schritt speichert sofort. Der Assistent lässt sich wieder öffnen, bis die erste Stufe geöffnet ist.
+> - Regeln einer Stufe stehen fest, sobald sie geöffnet ist. Überlege sie vorher.
+
+![Der Einrichtungsassistent](images/einrichten.png)
+
+## Review-Typen
+
+| Vorlage | Wofür |
+|---|---|
+| JBI Scoping Review | Scoping Review nach dem JBI Manual, Bericht nach PRISMA-ScR |
+| Systematic Review | nach dem Cochrane Handbook ohne Meta-Analyse: alles doppelt und verblindet, Bewertung des Verzerrungsrisikos, PRISMA 2020 |
+| Umbrella Review (JBI) | Reviews als Quellen, Überschneidung der Primärstudien, PRIOR |
+| Qualitative Evidenzsynthese (JBI) | PICo, Befunde mit Belegzitat, ENTREQ |
+| Rapid Review | doppelter Pilot, danach eine Person mit Prüfung durch eine zweite |
+| State of the Art | eine Stimme, keine Prüfungen |
+| Frei | keine Vorgaben, nichts wird blockiert |
+
+## Die Schritte des Assistenten
+
+1. **Ablauf.** Die Stationen der Vorlage. Du kannst Stationen weglassen, umbenennen und ihre Prüfungen (Gates) anpassen. Eine Station mit Gate sperrt alle späteren, bis die Prüfung besteht.
+2. **Regeln.** Je Station: Auswahlregel (einstimmig, liberal, eine Person mit Prüfung), Stimmen je Eintrag, Verblindung, Konfliktregel (Diskussion, dritte Person), ob „Maybe“ erlaubt ist, ob ein Ausschlussgrund Pflicht ist. Was die Vorlage festlegt, ist nicht änderbar.
+3. **Team.** Mitglieder über ihre Identitätsdateien aufnehmen und Rollen vergeben. Siehe [[Im Team arbeiten|Im-Team-arbeiten]].
+4. **Kriterien.** Ein- und Ausschlusskriterien mit Kürzel (I1, E1 …), nach dem Schema der Vorlage (etwa Population, Concept, Context). Die Kürzel der Ausschlusskriterien sind später die Ausschlussgründe.
+5. **Teilmengen** (optional). Eine Stufe in Teile aufteilen und Personen zuweisen.
+6. **Suche und Import.** Siehe [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]].
+7. **Formulare.** Extraktionsformular und Bewertungsinstrumente. Siehe [[Extraktion und Bewertung|Extraktion-und-Bewertung]].
+8. **Übersicht.** Zeigt, was noch fehlt.
+
+## Kriterien und Schlagwörter
+
+![Der Kriterieneditor](images/kriterien.png)
+
+Zu den Kriterien gehören Schlagwörter, die die App im Titel und Abstract hervorhebt: grün für Einschluss, rot für Ausschluss. Eine neue Fassung der Kriterien ist eine neue Version. Eine Stufe zeigt und prüft immer die Version, mit der sie geöffnet wurde.
+
+## Begriffe
+
+![Das Begriffsverzeichnis](images/begriffe.png)
+
+Der Bereich **Begriffe** ist Thesaurus und Glossar des Reviews. Nennt ein Schlagwort einen Begriff, werden auch dessen Synonyme und Unterbegriffe hervorgehoben. „Aus Thesaurus“ übernimmt Begriffe aus MeSH, AGROVOC oder einer eigenen SKOS-Datei; die App lädt den Thesaurus dafür einmal auf deinen Mac.
+
+## Der Bereich „Ablauf“
+
+![Der Ablauf eines Reviews mit seinen Stationen](images/ablauf.png)
+
+Nach dem Einrichten ist „Ablauf“ die Startseite des Reviews. Jede Station zeigt ihren Zustand (gesperrt, offen, läuft, abgeschlossen) und ihre Prüfungen. Hier öffnest du Stufen und weitere Runden.
+
+- **Regeln später ändern:** Die Tabelle der Regeln steht unten auf dieser Seite. Eine Änderung veröffentlicht eine neue Fassung des Ablaufs mit einem Vermerk und erscheint im Bericht als Abweichung, wenn das Protokoll schon registriert ist.
+- **Ein Gate überstimmen:** Die Leitung kann eine nicht bestandene Prüfung mit Begründung überstimmen. Auch das steht im Bericht.
+
+## Umbenennen und löschen
+
+Im Review unter **Einstellungen**: Der Titel gilt für alle, sobald sie das nächste Paket eingelesen haben. Löschen legt die Datei in den Papierkorb des Macs; von dort lässt sie sich zurücklegen. Gelöscht wird nur deine Kopie.

@@ -1,0 +1,54 @@
+# Im Team arbeiten
+
+> **Kurz gesagt**
+> - Es gibt keinen Server. Jede Person hat eine eigene Kopie des Reviews; der Stand reist als Datei.
+> - Die Leitung verteilt **Pakete**, die Mitglieder schicken **Rückmeldungen** zurück.
+> - Mit einem **gemeinsamen Ordner** geschieht beides von selbst.
+> - Verblindung hängt nicht an der Oberfläche: Was eine Person nicht sehen darf, steht nicht in ihrer Datei.
+
+## Mitglieder aufnehmen
+
+![Der Bereich Mitglieder](images/mitglieder.png)
+
+1. Jede Person speichert ihre **Identitätsdatei** (`.ortid`): auf der Übersicht oder in den Einstellungen.
+2. Sie schickt die Datei der Leitung.
+3. Die Leitung wählt im Bereich **Mitglieder** die Datei und eine Rolle.
+
+Neben jedem Mitglied steht der Fingerabdruck seines Schlüssels. Vergleicht ihn einmal auf einem anderen Weg (am Telefon, im Gespräch), dann ist sicher, dass die Datei von der richtigen Person stammt.
+
+## Von Hand austauschen
+
+![Der Bereich Austausch](images/austausch.png)
+
+| Datei | Wer erstellt sie | Inhalt |
+|---|---|---|
+| Paket (`.ortpkg`) | die Leitung, je Mitglied | der Stand des Reviews für diese Person |
+| Rückmeldung (`.ortvotes`) | jedes Mitglied | die eigenen signierten Entscheidungen |
+
+Der Kreislauf:
+
+1. Die Leitung speichert für jedes Mitglied ein Paket und schickt es (Mail, Chat, Stick).
+2. Das Mitglied liest es mit **„Paket einlesen“** ein. Beim ersten Mal entsteht daraus das Review.
+3. Das Mitglied arbeitet und speichert eine **Rückmeldung**.
+4. Die Leitung liest die Rückmeldungen ein, entblindet, klärt, schließt und verteilt neue Pakete.
+
+Dieselbe Datei zweimal einzulesen ändert nichts.
+
+## Gemeinsamer Ordner
+
+Statt Dateien von Hand zu verschicken, verknüpft jedes Mitglied im Bereich **Austausch** denselben Ordner eines Sync-Dienstes oder Laufwerks (Nextcloud, Seafile, Laufwerk der Hochschule).
+
+- **„Abgleichen“** liest ein, was für dich neu im Ordner liegt, und legt deinen Stand dort ab. Beim Öffnen des Reviews geschieht das von selbst.
+- Jede Datei (`.ortx`) ist für genau eine Person verschlüsselt. Der Ordner darf dem ganzen Team gehören, ohne dass die Verblindung leidet.
+- Ein neues Mitglied liest einmal seine `.ortx`-Datei aus dem Ordner ein und ist damit im Review und mit dem Ordner verknüpft.
+- Eine halb synchronisierte Datei meldet die App als „noch nicht lesbar“ und versucht es beim nächsten Abgleich wieder.
+
+> **Die Review-Datei selbst gehört nicht in den Ordner.** In den Ordner kommen nur die Austauschdateien, die die App dort ablegt.
+
+## Verblindung
+
+Solange eine Stufe verblindet ist, enthält ein Paket nur die eigenen Stimmen der Person, die es bekommt. Die Leitung sieht alle Stimmen, die bei ihr eingegangen sind. Erst **„Entblinden“** macht sie für alle sichtbar; danach lassen sich Konflikte klären.
+
+## Wenn etwas abgelehnt wird
+
+Beim Einlesen prüft die App jede Entscheidung: Signatur, lückenlose Kette, Rechte der Person, Regeln der Stufe. Was nicht passt, wird einzeln abgelehnt und mit Grund genannt, etwa eine Stimme in einer schon geschlossenen Stufe. Eine Datei mit falscher Signatur oder von einer unbekannten Person wird ganz abgelehnt.
