@@ -87,7 +87,7 @@ Die Leitung kann auf der Seite einer Screening-Stufe die **Relevanzsortierung** 
 
 - **Sie schließt nichts aus.** Jeder Eintrag bleibt in der Liste und braucht wie sonst seine Stimmen.
 - **Verblindet** lernt die Sortierung jeder Person nur aus deren eigenen Stimmen; sie verrät nichts über die anderen.
-- **Aufhören:** Unter „Relevanzsortierung“ steht, wie viele relevante Einträge mit 95 % Konfidenz mindestens gefunden sind (Test nach Callaghan & Müller-Hansen 2020). Ausschlüsse in Folge sind nur ein Hinweis. Ob vorzeitig aufgehört wird, entscheidet die Leitung.
+- **Aufhören:** Unter „Relevanzsortierung“ steht, wie viele relevante Einträge mit 95 % Konfidenz mindestens gefunden sind (Test nach Callaghan & Müller-Hansen 2020; er erscheint ab 20 Einträgen und nur, solange noch Einträge ungesichtet sind). Ausschlüsse in Folge sind nur ein Hinweis. Ob vorzeitig aufgehört wird, entscheidet die Leitung.
 - Der **Methodentext** nennt Verfahren, Werte und Seed.
 
 Zwei Verfahren stehen zur Wahl:
