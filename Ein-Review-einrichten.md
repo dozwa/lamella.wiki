@@ -58,3 +58,14 @@ Oben steht **„Als Nächstes: …“**. Ein Klick führt zur offenen Runde („
 ## Umbenennen und löschen
 
 Im Review unter **Einstellungen**: Der Titel gilt für alle, sobald sie das nächste Paket eingelesen haben. Löschen legt die Datei in den Papierkorb des Macs; von dort lässt sie sich zurücklegen. Gelöscht wird nur deine Kopie.
+
+## Archivieren
+
+Ab Version 0.5.1. Ein Review, das du nicht mehr täglich brauchst, etwa ein abgeschlossenes, legst du ins Archiv: im Review unter **Einstellungen** → **Archiv** → **„Archivieren“**. Es verschwindet dann aus der Liste der Reviews in der Seitenleiste und auf der Startseite.
+
+- **Wo es dann steht:** Am Ende der Liste der Reviews steht **„Archiv“** mit der Zahl der archivierten Reviews. Die Seite zeigt jedes mit seinem Stand und deiner Rolle.
+- **Weiter benutzen:** Ein Klick auf den Titel öffnet das Review wie gewohnt; du kannst darin weiterarbeiten, Pakete einlesen und Berichte speichern. Oben steht dann ein Hinweis, dass es im Archiv liegt.
+- **Wieder aktivieren:** Auf der Seite „Archiv“, im Hinweis oben im Review oder unter **Einstellungen** → **Archiv** mit **„Wieder aktivieren“**. Das Review steht dann wieder in der Liste.
+- **Löschen:** Auf der Seite „Archiv“ mit **„Löschen …“**, genau wie unter „Umbenennen und löschen“ beschrieben.
+
+Archivieren ändert nichts am Review selbst: Es kommt nichts ins Log und nichts in ein Paket. Das Archiv gilt nur für deinen Rechner; bei den anderen Mitgliedern bleibt das Review, wo es ist.
