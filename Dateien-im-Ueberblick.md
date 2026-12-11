@@ -4,7 +4,7 @@
 > - Lamella speichert alles in einem Ordner auf deinem Computer. Jedes Review ist eine eigene Datei. Diese Dateien sind **nicht verschlüsselt**; geschützt sind sie nur durch deinen Mac (Anmeldung, FileVault).
 > - Verschlüsselt sind dein privater Schlüssel (im Schlüsselbund des Macs bzw. in der Anmeldeinformationsverwaltung von Windows), deine Sicherung (`.ortkey`) und alles, was ihr austauscht (`.ortpkg`, `.ortvotes`, Dateien im gemeinsamen Ordner).
 > - Signiert ist jede Entscheidung im Log. Die Signatur zeigt, wer etwas entschieden hat und dass niemand es nachträglich geändert hat. Sie verbirgt nichts.
-> - Lamella schreibt keine Protokolldateien und sendet keine Nutzungsdaten.
+> - Lamella schreibt keine Protokolldateien. Nutzungsdaten sendet es nicht; nur mit deiner Einwilligung ein Lebenszeichen beim Start (siehe [[Datenschutz|Datenschutz]]).
 
 Diese Seite listet jede Art von Datei, die Lamella anlegt oder liest: wozu sie dient, wie sie aufgebaut ist, was darin steht und was davon verschlüsselt ist. Was über das Netz geht, steht auf der Seite [[Datenschutz|Datenschutz]].
 
@@ -19,6 +19,7 @@ Auf dem Mac: `~/Library/Application Support/org.openreviewtool.desktop/`. Unter 
 | Schlüssel der KI | Zugang zu deinem KI-Dienst | Text | der API-Schlüssel | im **Schlüsselbund** bzw. in der **Anmeldeinformationsverwaltung** (Konto `ai-api-key`), nie in den Einstellungen |
 | `settings.json` | Einstellungen der App | JSON | Sprache, Darstellung, Tastenkürzel, Adresse, Modell und Prompts der KI, Ordner für Exporte und Pakete, Adresse des Zeitstempeldienstes | lesbar |
 | `key-access`, `support.json`, `update.json` | Merkzettel der App: ob der Hinweis zum Schlüsselbund kam, wann die Frage nach Unterstützung kommt, welche Version schon angekündigt wurde | Text bzw. JSON | nichts Persönliches | lesbar |
+| `usage.json` | ob du zum Lebenszeichen beim Start gefragt wurdest | JSON | deine Antwort und, solange du eingewilligt hast, die Zufallsnummer der Installation | lesbar |
 | `reviews/<ID>.ortreview` | **ein Review** (mit `-wal` und `-shm`, solange es offen ist) | SQLite-Datenbank, siehe unten | Einträge mit Abstracts, alle Entscheidungen und Notizen, Namen der Mitglieder | **nicht verschlüsselt**; jedes Ereignis signiert |
 | `embeddings.sqlite` | Vektoren für die semantische Relevanzsortierung | SQLite: Modell, Prüfsumme von Titel und Abstract, Vektor | kein Text, aber die Vektoren lassen ungefähr auf den Inhalt schließen | lesbar |
 | `thesauri/<Name>.sqlite` | geladene Standard-Thesauri (MeSH, AGROVOC, GEMET) | SQLite: Begriffe, Bezeichnungen, Definitionen, Ober- und Unterbegriffe | öffentliche Vokabulare; dazu der Name der Datei, falls du sie selbst gewählt hast | lesbar |
