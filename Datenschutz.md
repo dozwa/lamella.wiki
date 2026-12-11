@@ -13,6 +13,8 @@ Die verbindliche Fassung ist die [Datenschutzerklärung](https://github.com/dozw
 |---|---|---|
 | KI-Vorschlag im Screening | Titel und Fragestellung des Reviews, Kriterien, Begriffe, Titel und Abstract des Eintrags | der Dienst, den du eingetragen hast |
 | KI-Vorschlag zur Extraktion | dazu die Felder des Formulars und der Text des Volltexts | derselbe Dienst |
+| Relevanzsortierung „KI-Vorwissen“: „Bewerten lassen“ (nur Leitung) | wie beim KI-Vorschlag im Screening, für jeden Eintrag der Stufe | derselbe Dienst |
+| Relevanzsortierung „semantisch“: „Berechnen“ | Titel und Abstract jedes Eintrags der Stufe, der Name des Modells | derselbe Dienst |
 | Prüfung auf Rückzüge | die DOIs der geprüften Einträge | Crossref |
 | Registrierung einlesen | die Kennung der Registrierung | OSF |
 | Zeitstempel | ein Hashwert | der Dienst, den du eingetragen hast |

@@ -13,7 +13,7 @@ Alle Einträge, die nach Titel und Abstract eingeschlossen wurden. Die Zahlen ob
 
 ## Aus einem Ordner
 
-1. **„Ordner wählen“** verknüpft einen Ordner mit PDFs. Wo er liegt, gilt nur für diesen Mac und steht nicht im Log; jedes Mitglied verknüpft seinen eigenen.
+1. **„Ordner wählen“** verknüpft einen Ordner mit PDFs. Wo er liegt, gilt nur für diesen Mac und steht nicht im Log; jedes Mitglied verknüpft seinen eigenen. Fehlt der Ordner auf deinem Mac, zeigt auch der PDF-Leser im Screening, in der Extraktion und im Bereich „Volltexte“ den Knopf „Ordner wählen“.
 2. **„Im Ordner suchen“** schlägt zu jedem Eintrag passende Dateien vor (nach DOI, Autor, Jahr, Titel im Dateinamen). Du bestätigst jede Zuordnung.
 3. Die App merkt sich die Prüfsumme der Datei. **„Dateien prüfen“** zeigt, ob eine Datei fehlt oder sich geändert hat.
 
@@ -29,7 +29,8 @@ Ein Eintrag ohne Volltext bekommt den Status „nicht beschaffbar“ mit einem G
 
 Im Volltext-Screening und bei der Extraktion steht das PDF neben dem Eintrag.
 
-- **Markieren:** Text auswählen, Farbe wählen, auf Wunsch eine Notiz dazu. Die Markierung liegt im Log, nicht im PDF.
+- **Markieren:** Text auswählen, Farbe wählen oder „Kommentieren“ für eine Notiz dazu. Die Markierung liegt im Log, nicht im PDF.
+- **Weiterverwenden:** Neben den Farben stehen „Kopieren“ und bei der Extraktion „In „Feld“ übernehmen“ samt einer Auswahl aller Textfelder des Formulars. Das geht direkt mit der Auswahl, ohne sie vorher zu markieren; übernommener Text wird zugleich markiert. Siehe [[Extraktion und Bewertung|Extraktion-und-Bewertung]].
 - **Sichtbarkeit:** Deine eigenen Markierungen siehst du immer. Die der anderen erst, wenn die Stufe entblindet ist.
 - **Begriffe:** Schlagwörter und Begriffe des Reviews sind auch im Volltext hervorgehoben.
 - **Neue Datei:** Wird einem Eintrag eine andere Datei zugeordnet, bleiben alte Markierungen erhalten und sind als veraltet gekennzeichnet.

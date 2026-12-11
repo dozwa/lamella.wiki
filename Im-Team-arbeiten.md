@@ -38,7 +38,8 @@ Dieselbe Datei zweimal einzulesen ändert nichts.
 
 Statt Dateien von Hand zu verschicken, verknüpft jedes Mitglied im Bereich **Austausch** denselben Ordner eines Sync-Dienstes oder Laufwerks (Nextcloud, Seafile, Laufwerk der Hochschule).
 
-- **„Abgleichen“** liest ein, was für dich neu im Ordner liegt, und legt deinen Stand dort ab. Beim Öffnen des Reviews geschieht das von selbst.
+- **„Abgleichen“** liest ein, was für dich neu im Ordner liegt, und legt deinen Stand dort ab. Von selbst geschieht das beim Öffnen des Reviews, beim Öffnen der Screening-Seite (vor dem Abstimmen) und nach jedem Schritt der Leitung, den das Team wissen muss: Runde öffnen, entblinden, schließen, neue Regeln, neues Formular.
+- Ohne verknüpften Ordner erinnert die App die Leitung nach solchen Schritten: „Schick den Mitgliedern unter „Austausch“ ein neues Paket.“
 - Jede Datei (`.ortx`) ist für genau eine Person verschlüsselt. Der Ordner darf dem ganzen Team gehören, ohne dass die Verblindung leidet.
 - Ein neues Mitglied liest einmal seine `.ortx`-Datei aus dem Ordner ein und ist damit im Review und mit dem Ordner verknüpft.
 - Eine halb synchronisierte Datei meldet die App als „noch nicht lesbar“ und versucht es beim nächsten Abgleich wieder.
@@ -52,3 +53,7 @@ Solange eine Stufe verblindet ist, enthält ein Paket nur die eigenen Stimmen de
 ## Wenn etwas abgelehnt wird
 
 Beim Einlesen prüft die App jede Entscheidung: Signatur, lückenlose Kette, Rechte der Person, Regeln der Stufe. Was nicht passt, wird einzeln abgelehnt und mit Grund genannt, etwa eine Stimme in einer schon geschlossenen Stufe. Eine Datei mit falscher Signatur oder von einer unbekannten Person wird ganz abgelehnt.
+
+Kommt deine Stimme oder ein Formularwert erst bei der Leitung an, nachdem sie die Stufe geschlossen hat, erfährst du es mit dem nächsten Paket: „In „…“ kam deine Arbeit an … erst nach dem Schließen der Stufe an und zählt nicht.“ Solche Hinweise und Abweisungen bleiben im Bereich **Austausch** stehen, bis jemand **„Gesehen“** wählt, und erscheinen danach nicht bei jedem Abgleich neu.
+
+Ist eine Datei für jemand anderen bestimmt, sagt die Meldung, für wen, und wie deine eigene Datei im Ordner heißt.

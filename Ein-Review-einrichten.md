@@ -17,16 +17,18 @@
 | Qualitative Evidenzsynthese (JBI) | PICo, Befunde mit Belegzitat, ENTREQ |
 | Rapid Review | doppelter Pilot, danach eine Person mit Prüfung durch eine zweite |
 | State of the Art | eine Stimme, keine Prüfungen |
-| Frei | keine Vorgaben, nichts wird blockiert |
+| Frei | keine Vorgaben, nichts wird blockiert; nur Screening, keine Extraktion |
+
+Beim Anlegen sagt jeder Typ in Alltagssprache, wann er passt. Weißt du es nicht, schlägt **„Welcher Typ passt?“** ihn über eine Frage vor („Was willst du herausfinden?“).
 
 ## Die Schritte des Assistenten
 
-1. **Ablauf.** Die Stationen der Vorlage. Du kannst Stationen weglassen, umbenennen und ihre Prüfungen (Gates) anpassen. Eine Station mit Gate sperrt alle späteren, bis die Prüfung besteht.
-2. **Regeln.** Je Station: Auswahlregel (einstimmig, liberal, eine Person mit Prüfung), Stimmen je Eintrag, Verblindung, Konfliktregel (Diskussion, dritte Person), ob „Maybe“ erlaubt ist, ob ein Ausschlussgrund Pflicht ist. Was die Vorlage festlegt, ist nicht änderbar.
+1. **Ablauf.** Die Stationen der Vorlage, zuerst als Übersicht. **„Passt so (empfohlen)“** übernimmt sie; mit **„Anpassen …“** kannst du Stationen weglassen, umbenennen und ihre Prüfungen (Gates) anpassen. Eine Station mit Gate sperrt alle späteren, bis die Prüfung besteht. Der Assistent bietet nur Prüfungen an, deren Werkzeug die Vorlage hat.
+2. **Regeln.** Je Station: Auswahlregel (einstimmig, liberal, eine Person mit Prüfung), Stimmen je Eintrag, Verblindung, Konfliktregel (Diskussion, dritte Person), ob „Maybe“ erlaubt ist, ob ein Ausschlussgrund Pflicht ist. Was die Station selbst festlegt (etwa den Hauptgrund beim Volltext), steht als „von der Station festgelegt“ da und ist nicht änderbar. Prüfmenge und KI-Zweitstimme erscheinen nur, wo die Auswahlregel sie nutzt („Eine Stimme, zweite Person prüft“). Stimmst du allein ab, sind die Regeln eingeklappt („Regeln zeigen“).
 3. **Team.** Mitglieder über ihre Identitätsdateien aufnehmen und Rollen vergeben. Siehe [[Im Team arbeiten|Im-Team-arbeiten]].
-4. **Kriterien.** Ein- und Ausschlusskriterien mit Kürzel (I1, E1 …), nach dem Schema der Vorlage (etwa Population, Concept, Context). Die Kürzel der Ausschlusskriterien sind später die Ausschlussgründe.
+4. **Kriterien.** Ein- und Ausschlusskriterien mit Kürzel (I1, E1 …), nach dem Schema der Vorlage (etwa Population, Concept, Context). Die Kürzel der Ausschlusskriterien sind später die Ausschlussgründe. Ein neues Kriterium steht hinter dem letzten seiner Art. Gehst du mit ungespeicherten Kriterien auf „Weiter“, fragt der Assistent nach.
 5. **Teilmengen** (optional). Eine Stufe in Teile aufteilen und Personen zuweisen.
-6. **Suche und Import.** Siehe [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]].
+6. **Suche und Import.** Siehe [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]]. Sind die Treffer eingelesen, führt **„Erste Stufe öffnen“** direkt zur ersten Stufe.
 7. **Formulare.** Extraktionsformular und Bewertungsinstrumente. Siehe [[Extraktion und Bewertung|Extraktion-und-Bewertung]].
 8. **Übersicht.** Zeigt, was noch fehlt.
 
@@ -48,8 +50,10 @@ Der Bereich **Begriffe** ist Thesaurus und Glossar des Reviews. Nennt ein Schlag
 
 Nach dem Einrichten ist „Ablauf“ die Startseite des Reviews. Jede Station zeigt ihren Zustand (gesperrt, offen, läuft, abgeschlossen) und ihre Prüfungen. Hier öffnest du Stufen und weitere Runden.
 
-- **Regeln später ändern:** Die Tabelle der Regeln steht unten auf dieser Seite. Eine Änderung veröffentlicht eine neue Fassung des Ablaufs mit einem Vermerk und erscheint im Bericht als Abweichung, wenn das Protokoll schon registriert ist.
-- **Ein Gate überstimmen:** Die Leitung kann eine nicht bestandene Prüfung mit Begründung überstimmen. Auch das steht im Bericht.
+Oben steht **„Als Nächstes: …“**. Ein Klick führt zur offenen Runde („Weiter screenen“, „Weiterarbeiten“) oder zur Station, die als Nächstes dran ist.
+
+- **Regeln später ändern:** Die Tabelle der Regeln steht unten auf dieser Seite. Eine Änderung veröffentlicht eine neue Fassung des Ablaufs mit einem Vermerk und erscheint im Bericht als Abweichung, wenn das Protokoll schon registriert ist. Hat die Leitung Schwelle oder Regel einer Station geändert, sagt der Text der Station, was jetzt gilt.
+- **Ein Gate übersteuern:** Mit **„Übersteuern …“** (rechts an der Station) kann die Leitung eine nicht bestandene Prüfung mit Begründung übergehen. Auch das steht im Bericht.
 
 ## Umbenennen und löschen
 

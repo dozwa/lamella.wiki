@@ -3,7 +3,10 @@
 ## Häufige Fragen
 
 **macOS sagt, die App könne nicht geöffnet werden.**
-Die App ist noch nicht signiert. Gib sie frei unter Systemeinstellungen → Datenschutz & Sicherheit → „Dennoch öffnen“.
+Seit Version 0.4.0 ist die App signiert und notarisiert. Bei einer älteren Version gibst du sie frei unter Systemeinstellungen → Datenschutz & Sicherheit → „Dennoch öffnen“.
+
+**Läuft Lamella auf meinem Intel-Mac?**
+Bis Version 0.4.1. Neuere Versionen gibt es nur für Apple Silicon (M1 und neuer).
 
 **macOS fragt nach meinem Passwort.**
 Die App liest deinen Schlüssel aus dem Schlüsselbund. Mit „Immer erlauben“ fragt macOS nicht wieder.
@@ -16,6 +19,9 @@ Die Stufe ist verblindet. Die Leitung entblindet sie, wenn alle fertig sind; dan
 
 **Meine Stimmen kommen bei der Leitung nicht an.**
 Du musst eine Rückmeldung speichern und schicken, oder im gemeinsamen Ordner abgleichen. Die Leitung muss sie einlesen.
+
+**Meine Arbeit „zählt nicht“.**
+Deine Stimmen oder Formularwerte kamen bei der Leitung erst an, nachdem sie die Stufe geschlossen hatte. Das erfährst du mit dem nächsten Paket im Bereich „Austausch“.
 
 **Beim Einlesen wurden Ereignisse abgelehnt.**
 Der Bericht nach dem Einlesen nennt je Ereignis den Grund. Häufig: Die Stufe war schon geschlossen, oder ein früheres Ereignis derselben Person fehlt. Im zweiten Fall hilft eine neue, vollständige Rückmeldung.
@@ -34,10 +40,10 @@ Nein. Die extrahierten Werte gibst du als CSV aus und rechnest in R oder einem a
 
 ## Grenzen
 
-- Die App ist eine frühe Version und noch nicht signiert.
+- Die App ist eine frühe Version.
 - Sie sucht nicht selbst in Datenbanken.
 - Sie schreibt nichts nach Zotero.
-- Updates installierst du von Hand von der Releases-Seite.
+- Updates sucht und installiert die App selbst (siehe [[Installieren und erster Start|Installieren-und-erster-Start]]); einen Intel-Mac unterstützt sie nur bis Version 0.4.1.
 
 ## Einen Fehler melden
 
