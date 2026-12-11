@@ -5,8 +5,8 @@ Lamella ist eine Mac-App für das Screening und die Extraktion in Scoping Review
 > **Kurz gesagt**
 > - **Kein Server, kein Konto.** Jede Person hat die App und eine eigene Kopie des Reviews. Entscheidungen reisen als Dateien oder über einen gemeinsamen Ordner.
 > - **Jede Entscheidung ist signiert** und lässt sich nachträglich nicht ändern, nur durch eine neue ersetzen.
-> - **Der Ablauf kommt aus einer Vorlage** (JBI Scoping Review, Systematic Review, Rapid Review und weitere). Eine Station öffnet sich erst, wenn die vorige ihre Prüfung besteht.
-> - Neu hier? Erst [[Installieren und erster Start|Installieren-und-erster-Start]], dann ein Beispiel-Review anlegen.
+> - **Der Ablauf kommt aus einer Vorlage** (JBI Scoping Review, Systematic Review, Rapid Review und weitere). Er besteht aus Schritten, den Stationen; eine Station öffnet sich erst, wenn die vorige ihre Prüfung besteht.
+> - **Neu hier?** Erst [[Installieren und erster Start|Installieren-und-erster-Start]], dann der Rundgang [[Erste Schritte|Erste-Schritte]] an den Beispiel-Reviews. Unbekannte Wörter erklärt das [[Glossar|Glossar]].
 
 ![Die Übersicht mit den eigenen Reviews](images/uebersicht.png)
 
@@ -15,6 +15,7 @@ Lamella ist eine Mac-App für das Screening und die Extraktion in Scoping Review
 | Ich möchte … | Seite |
 |---|---|
 | die App installieren und meine Identität anlegen | [[Installieren und erster Start|Installieren-und-erster-Start]] |
+| Lamella an einem Beispiel kennenlernen | [[Erste Schritte|Erste-Schritte]] |
 | ein Review anlegen und einrichten | [[Ein Review einrichten|Ein-Review-einrichten]] |
 | die Suche festhalten, Treffer einlesen, Dubletten klären | [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]] |
 | Titel und Abstracts oder Volltexte screenen | [[Screening|Screening]] |
@@ -23,7 +24,9 @@ Lamella ist eine Mac-App für das Screening und die Extraktion in Scoping Review
 | mit anderen zusammenarbeiten | [[Im Team arbeiten|Im-Team-arbeiten]] |
 | eine KI vorschlagen lassen | [[KI einrichten und nutzen|KI-einrichten-und-nutzen]] |
 | Flussdiagramm, Methodentext und Tabellen ausgeben | [[Bericht, Registrierung und Reproduktionspaket|Bericht-Registrierung-und-Reproduktionspaket]] |
+| verstehen, was Kappa und die anderen Kennzahlen sagen | [[Kennzahlen verstehen|Kennzahlen-verstehen]] |
 | belegen, dass nichts verändert wurde | [[Nachweis|Nachweis]] |
+| ein Wort nachschlagen | [[Glossar|Glossar]] |
 | wissen, was die App wohin sendet | [[Datenschutz|Datenschutz]] |
 | einen Fehler melden | [[Fragen und Fehler|Fragen-und-Fehler]] |
 
@@ -39,7 +42,14 @@ flowchart LR
     F --> G["Bericht"]
 ```
 
-Die Methode selbst (was JBI, Cochrane oder PRISMA an einer Stelle verlangen) erklärt die App: das „?“ oben rechts auf jeder Seite eines Reviews und der Bereich „Leitlinie“. Dieses Handbuch erklärt nur die Bedienung.
+## Wo die Methode erklärt ist
+
+Dieses Handbuch erklärt die Bedienung. Die Methode selbst, also was JBI, Cochrane oder PRISMA an einer Stelle verlangen, erklärt die App, passend zum Review-Typ:
+
+- **„?“ oben rechts** auf jeder Seite eines Reviews öffnet die Einträge, die zur offenen Seite oder Station gehören: etwa beim Pilot, wie groß die Stichprobe sein soll und was bei zu wenig Übereinstimmung zu tun ist.
+- Der Bereich **Leitlinie** im Review zeigt alle Einträge der Reihe nach, jeweils mit Quelle und Link zum Original.
+
+Wer neu in Reviews ist, liest am besten die Leitlinie einmal ganz, bevor das eigene Review beginnt.
 
 ## Rollen
 
@@ -49,3 +59,5 @@ Die Methode selbst (was JBI, Cochrane oder PRISMA an einer Stelle verlangen) erk
 | Admin | verwaltet das Review mit der Leitung |
 | Reviewer | abstimmen, extrahieren, markieren |
 | Lesend | ansehen |
+
+Was du als Erstes tust, hängt von deiner Rolle ab: Als **Leitung** legst du das Review an ([[Ein Review einrichten|Ein-Review-einrichten]]). Als **Mitglied** schickst du der Leitung deine Identitätsdatei und wartest auf ein Paket ([Als Mitglied: der kurze Weg](Im-Team-arbeiten#als-mitglied-der-kurze-weg)). **Allein** bist du Leitung und einzige Person, die abstimmt ([Allein arbeiten](Ein-Review-einrichten#allein-arbeiten)).

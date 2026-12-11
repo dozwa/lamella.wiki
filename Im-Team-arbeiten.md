@@ -16,6 +16,19 @@
 
 Neben jedem Mitglied steht der Fingerabdruck seines Schlüssels. Vergleicht ihn einmal auf einem anderen Weg (am Telefon, im Gespräch), dann ist sicher, dass die Datei von der richtigen Person stammt.
 
+## Als Mitglied: der kurze Weg
+
+Du wurdest in ein Review eingeladen und willst nur mitarbeiten? Mehr als diese Schritte brauchst du nicht:
+
+1. **App installieren und Identität anlegen** ([[Installieren und erster Start|Installieren-und-erster-Start]]).
+2. **Identitätsdatei schicken:** auf der Startseite oder unter Einstellungen speichern und der Leitung schicken (Mail, Chat). Sie enthält deinen Namen und deinen öffentlichen Schlüssel, nichts Geheimes.
+3. **Paket einlesen:** Die Leitung schickt dir ein Paket (`.ortpkg`) oder sagt dir, welchen gemeinsamen Ordner du verknüpfen sollst. Mit **„Paket einlesen“** entsteht daraus das Review auf deinem Mac.
+4. **Arbeiten:** Im Review führt **„Als Nächstes“** im Bereich **Ablauf** zu deiner offenen Arbeit. Wie das Screening geht, steht unter [[Screening|Screening]].
+5. **Zurückschicken:** Speichere im Bereich **Austausch** eine **Rückmeldung** und schick sie der Leitung. Mit einem gemeinsamen Ordner reicht **„Abgleichen“**, oft geschieht das von selbst.
+6. **Wiederholen:** Öffnet die Leitung eine neue Runde oder entblindet sie, bekommst du ein neues Paket. Lies es ein wie beim ersten Mal.
+
+Zum Üben, bevor es ernst wird: [[Erste Schritte|Erste-Schritte]].
+
 ## Von Hand austauschen
 
 ![Der Bereich Austausch](images/austausch.png)

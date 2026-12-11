@@ -36,9 +36,11 @@ Auf einem neuen Mac wählst du beim ersten Start „Ich habe schon eine Identit�
 
 ## Erst einmal ausprobieren
 
-Auf der Startseite steht der Bereich **„Zum Kennenlernen“**: „Beispiele anlegen …“, „Benutzerhandbuch öffnen“ und die Tasten fürs Screening. Solange du noch kein eigenes Review hast, steht er ganz oben.
+Auf der Startseite steht der Bereich **„Zum Kennenlernen“**: „Beispiele anlegen …“, „Rundgang im Handbuch“ (öffnet [[Erste Schritte|Erste-Schritte]]) und die Tasten fürs Screening. Solange du noch kein eigenes Review hast, steht er ganz oben.
 
 **„Beispiele anlegen …“** legt fertige Beispiel-Reviews in verschiedenen Ständen an: frisch eingerichtet, mitten im Screening, im Pilot, bei den Volltexten, mit fertigem Bericht und eines zum gemeinsamen Ausprobieren. Einträge und Teammitglieder sind erfunden. Ein Beispiel lässt sich wie jedes Review wieder löschen (im Review unter „Einstellungen“).
+
+Welches Beispiel wofür taugt und was du darin ausprobieren kannst, zeigt der Rundgang [[Erste Schritte|Erste-Schritte]].
 
 Unter **„Deine Reviews“** zeigt jedes Review seinen Stand: wie viele Stationen erledigt sind und was als Nächstes ansteht.
 

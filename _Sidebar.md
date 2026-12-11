@@ -1,6 +1,7 @@
 **[[Start|Home]]**
 
 **Anfangen**
+- [[Erste Schritte|Erste-Schritte]]
 - [[Installieren und erster Start|Installieren-und-erster-Start]]
 - [[Ein Review einrichten|Ein-Review-einrichten]]
 - [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]]
@@ -17,6 +18,8 @@
 - [[Nachweis|Nachweis]]
 
 **Nachschlagen**
+- [[Glossar|Glossar]]
+- [[Kennzahlen verstehen|Kennzahlen-verstehen]]
 - [[Datenschutz|Datenschutz]]
 - [[Dateien im Überblick|Dateien-im-Ueberblick]]
 - [[Fragen und Fehler|Fragen-und-Fehler]]

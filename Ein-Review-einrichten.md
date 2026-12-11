@@ -9,15 +9,29 @@
 
 ## Review-Typen
 
-| Vorlage | Wofür |
+Der Typ legt fest, welche Stationen das Review hat und wie streng die Regeln sind. Wähle nach deiner Frage:
+
+| Deine Frage | Typ | Was das heißt |
+|---|---|---|
+| Was gibt es zu einem Thema, und wo fehlt Forschung? | **JBI Scoping Review** | Ein Überblick über ein Forschungsfeld. Ihr wählt zu zweit aus, tragt zusammen, was die Quellen untersuchen, und bewertet ihre Qualität nicht. |
+| Wirkt etwas, und wie stark ist der Beleg? | **Systematic Review** | Eine eng gefasste Frage, streng beantwortet: alles doppelt und verblindet, dazu eine Bewertung, wie verlässlich jede Studie ist. |
+| Was sagen die vorhandenen Reviews zusammen? | **Umbrella Review (JBI)** | Eure Quellen sind selbst Reviews. Die App zeigt, wo sie dieselben Studien zählen. |
+| Wie erleben Menschen etwas? | **Qualitative Evidenzsynthese (JBI)** | Ihr sammelt Befunde aus Interviews und anderen qualitativen Studien, jeweils mit Zitat als Beleg, und fasst sie zusammen. |
+| Ich brauche schnell eine belastbare Antwort. | **Rapid Review** | Erst üben zwei Personen gemeinsam, bis sie sich einig sind; danach entscheidet eine, und eine zweite prüft die Ausschlüsse. |
+| Wo steht das Feld gerade? | **State of the Art** | Eine Person genügt, nichts wird blockiert. Gut für die Einleitung einer Arbeit oder die Lehre. |
+| Ich will erst einmal ausprobieren. | **Frei** | Keine Vorgaben, nur Screening, keine Formulare. |
+
+Für Fachleute, nach welcher Leitlinie sich jeder Typ richtet:
+
+| Vorlage | Richtet sich nach |
 |---|---|
-| JBI Scoping Review | Scoping Review nach dem JBI Manual, Bericht nach PRISMA-ScR |
-| Systematic Review | nach dem Cochrane Handbook ohne Meta-Analyse: alles doppelt und verblindet, Bewertung des Verzerrungsrisikos, PRISMA 2020 |
-| Umbrella Review (JBI) | Reviews als Quellen, Überschneidung der Primärstudien, PRIOR |
-| Qualitative Evidenzsynthese (JBI) | PICo, Befunde mit Belegzitat, ENTREQ |
-| Rapid Review | doppelter Pilot, danach eine Person mit Prüfung durch eine zweite |
+| JBI Scoping Review | JBI Manual, Bericht nach PRISMA-ScR |
+| Systematic Review | Cochrane Handbook ohne Meta-Analyse, Bewertung des Verzerrungsrisikos, PRISMA 2020 |
+| Umbrella Review (JBI) | JBI Manual, Überschneidung der Primärstudien (CCA), Checkliste PRIOR |
+| Qualitative Evidenzsynthese (JBI) | JBI Manual, Frage nach PICo, Meta-Aggregation, Checkliste ENTREQ |
+| Rapid Review | Cochrane Rapid Reviews (2024): doppelter Pilot bis Kappa 0,8, danach eine Person mit Prüfung |
 | State of the Art | eine Stimme, keine Prüfungen |
-| Frei | keine Vorgaben, nichts wird blockiert; nur Screening, keine Extraktion |
+| Frei | keine Vorgaben, nichts wird blockiert |
 
 Beim Anlegen sagt jeder Typ in Alltagssprache, wann er passt. Weißt du es nicht, schlägt **„Welcher Typ passt?“** ihn über eine Frage vor („Was willst du herausfinden?“).
 
@@ -31,6 +45,15 @@ Beim Anlegen sagt jeder Typ in Alltagssprache, wann er passt. Weißt du es nicht
 6. **Suche und Import.** Siehe [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]]. Sind die Treffer eingelesen, führt **„Erste Stufe öffnen“** direkt zur ersten Stufe.
 7. **Formulare.** Extraktionsformular und Bewertungsinstrumente. Siehe [[Extraktion und Bewertung|Extraktion-und-Bewertung]].
 8. **Übersicht.** Zeigt, was noch fehlt.
+
+## Allein arbeiten
+
+Du kannst ein Review auch ohne Team führen: Du bist dann Leitung und die einzige Person, die abstimmt.
+
+- **Typ:** „State of the Art“ ist dafür gemacht. Die anderen Typen sind für zwei Stimmen je Eintrag gedacht; ihre Prüfungen, etwa die Übereinstimmung im Pilot, setzen ein Team voraus.
+- **Was wegfällt:** Konflikte, Klärung, Verblindung und Übereinstimmung. Die Seite einer Stufe blendet sie aus, die Regeln im Assistenten sind eingeklappt („Regeln zeigen“).
+- **Was bleibt:** Alles andere, vom Import bis zum Bericht. Der Methodentext nennt als Einschränkung, dass nur eine Person ausgewählt hat.
+- **Später ein Team:** Nimmst du später Mitglieder auf, greifen die Regeln, sobald sie abstimmen.
 
 ## Kriterien und Schlagwörter
 
