@@ -7,7 +7,7 @@
 
 ## Das Review und sein Ablauf
 
-- **Review:** Dein Projekt in Lamella: eine Datei auf deinem Mac mit allen Einträgen und Entscheidungen. Jede Person im Team hat eine eigene Kopie. Achtung: In einem Umbrella Review heißen auch die Quellen „Reviews“.
+- **Review:** Dein Projekt in Lamella: eine Datei auf deinem Rechner mit allen Einträgen und Entscheidungen. Jede Person im Team hat eine eigene Kopie. Achtung: In einem Umbrella Review heißen auch die Quellen „Reviews“.
 - **Review-Typ, Vorlage:** Legt beim Anlegen fest, welche Stationen das Review hat und welche Regeln gelten (etwa JBI Scoping Review oder Rapid Review). Welcher passt: [[Ein Review einrichten|Ein-Review-einrichten]].
 - **Einrichtungsassistent:** Führt nach dem Anlegen Schritt für Schritt durch Ablauf, Regeln, Team, Kriterien, Suche und Formulare. Er lässt sich wieder öffnen, bis die erste Stufe offen ist.
 - **Ablauf:** Die Startseite eines Reviews: alle Stationen von links nach rechts mit ihrem Zustand, darüber „Als Nächstes“.
@@ -24,7 +24,7 @@
 - **Import:** Das Einlesen der Treffer einer Suche aus einer Datei (RIS, BibTeX, PubMed). Siehe [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]].
 - **Dublette:** Derselbe Eintrag mehrfach, etwa aus zwei Datenbanken. Genau gleiche erkennt die App beim Import; ähnliche schlägt sie als Paar vor, und jemand entscheidet.
 - **Quelle, Studie, Bündeln:** Mehrere Einträge können zu einer Studie gehören (Artikel, Protokoll, Kongressbeitrag). Beim **Bündeln** fasst die Leitung sie zusammen; dann zählt die Studie einmal. Siehe [[Extraktion und Bewertung|Extraktion-und-Bewertung]].
-- **Volltext:** Das PDF zu einem Eintrag. Es liegt in einem Ordner auf deinem Mac oder in Zotero, nie in der Review-Datei. Siehe [[Volltexte|Volltexte]].
+- **Volltext:** Das PDF zu einem Eintrag. Es liegt in einem Ordner auf deinem Rechner oder in Zotero, nie in der Review-Datei. Siehe [[Volltexte|Volltexte]].
 
 ## Entscheiden
 

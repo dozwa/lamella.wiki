@@ -2,6 +2,9 @@
 
 ## Häufige Fragen
 
+**Windows warnt: „Der Computer wurde durch Windows geschützt“.**
+Der Installer ist nicht von Microsoft signiert. Wähle „Weitere Informationen“, dann „Trotzdem ausführen“. Er kommt von der Releases-Seite des Projekts; Updates prüft die App danach selbst mit ihrer eingebauten Signatur.
+
 **macOS sagt, die App könne nicht geöffnet werden.**
 Seit Version 0.4.0 ist die App signiert und notarisiert. Bei einer älteren Version gibst du sie frei unter Systemeinstellungen → Datenschutz & Sicherheit → „Dennoch öffnen“.
 
@@ -26,14 +29,14 @@ Deine Stimmen oder Formularwerte kamen bei der Leitung erst an, nachdem sie die 
 **Beim Einlesen wurden Ereignisse abgelehnt.**
 Der Bericht nach dem Einlesen nennt je Ereignis den Grund. Häufig: Die Stufe war schon geschlossen, oder ein früheres Ereignis derselben Person fehlt. Im zweiten Fall hilft eine neue, vollständige Rückmeldung.
 
-**Kann ich auf zwei Macs arbeiten?**
-Nicht gleichzeitig unter derselben Identität. Für einen Umzug: Identität sichern, auf dem neuen Mac wiederherstellen, den Datenordner kopieren, den alten Mac nicht weiter benutzen.
+**Kann ich auf zwei Rechnern arbeiten?**
+Nicht gleichzeitig unter derselben Identität. Für einen Umzug: Identität sichern, auf dem neuen Rechner wiederherstellen, den Datenordner kopieren, den alten nicht weiter benutzen. Das geht auch von einem Mac auf einen Windows-Rechner und zurück.
 
 **Kann ich eine Entscheidung löschen?**
 Nein. Du kannst sie durch eine neue ersetzen, solange die Stufe offen ist. Die frühere bleibt im Log.
 
 **Gibt es Lamella für Windows oder Linux?**
-Nein, nur für den Mac. Das Prüfwerkzeug gibt es für alle drei Systeme.
+Für Windows ab Version 0.5.2 (64 Bit, Installer auf der Releases-Seite), für Linux nicht. Das Prüfwerkzeug gibt es für alle drei Systeme. Im Team kann jede Person ihr eigenes System benutzen; die Austauschdateien sind dieselben.
 
 **Rechnet Lamella eine Meta-Analyse?**
 Nein. Die extrahierten Werte gibst du als CSV aus und rechnest in R oder einem anderen Programm weiter.

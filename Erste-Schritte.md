@@ -1,7 +1,7 @@
 # Erste Schritte
 
 > **Kurz gesagt**
-> - Am schnellsten lernst du Lamella an den **Beispiel-Reviews** kennen. Einträge und Teammitglieder darin sind erfunden; nichts davon verlässt deinen Mac.
+> - Am schnellsten lernst du Lamella an den **Beispiel-Reviews** kennen. Einträge und Teammitglieder darin sind erfunden; nichts davon verlässt deinen Rechner.
 > - Dieser Rundgang dauert etwa 20 Minuten. Er führt durch Screening, Ablauf, Pilot, Volltext und Bericht.
 > - Danach weißt du, welche Seite dieses Handbuchs du für dein eigenes Review brauchst.
 

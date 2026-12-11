@@ -1,7 +1,7 @@
 # Volltexte
 
 > **Kurz gesagt**
-> - Volltexte bleiben, wo sie sind: in einem **Ordner** auf deinem Mac oder in **Zotero**. Die App liest sie und ändert sie nie.
+> - Volltexte bleiben, wo sie sind: in einem **Ordner** auf deinem Rechner oder in **Zotero**. Die App liest sie und ändert sie nie.
 > - Jeder Eintrag bekommt einen Status: beschafft, nicht beschaffbar oder offen.
 > - Das Volltext-Screening öffnet sich erst, wenn kein Eintrag mehr offen ist. Die Leitung kann es mit Begründung früher freigeben.
 > - Liegen die PDFs in einer Zotero-Gruppe, braucht jedes Mitglied die Gruppe in seinem eigenen Zotero.
@@ -14,7 +14,7 @@ Alle Einträge, die nach Titel und Abstract eingeschlossen wurden. Die Zahlen ob
 
 ## Aus einem Ordner
 
-1. **„Ordner wählen“** verknüpft einen Ordner mit PDFs. Wo er liegt, gilt nur für diesen Mac und steht nicht im Log; jedes Mitglied verknüpft seinen eigenen. Fehlt der Ordner auf deinem Mac, zeigt auch der PDF-Leser im Screening, in der Extraktion und im Bereich „Volltexte“ den Knopf „Ordner wählen“.
+1. **„Ordner wählen“** verknüpft einen Ordner mit PDFs. Wo er liegt, gilt nur für diesen Rechner und steht nicht im Log; jedes Mitglied verknüpft seinen eigenen. Fehlt der Ordner auf deinem Mac, zeigt auch der PDF-Leser im Screening, in der Extraktion und im Bereich „Volltexte“ den Knopf „Ordner wählen“.
 2. **„Im Ordner suchen“** schlägt zu jedem Eintrag passende Dateien vor (nach DOI, Autor, Jahr, Titel im Dateinamen). Du bestätigst jede Zuordnung.
 3. Die App merkt sich die Prüfsumme der Datei. **„Dateien prüfen“** zeigt, ob eine Datei fehlt oder sich geändert hat.
 

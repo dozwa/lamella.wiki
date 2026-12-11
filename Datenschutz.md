@@ -21,9 +21,9 @@ Die verbindliche Fassung ist die [Datenschutzerklärung](https://github.com/dozw
 | Thesaurus laden | nichts außer der Anfrage nach der Datei | NLM (MeSH) oder FAO (AGROVOC) |
 | Suche nach Updates (bei jedem Start, abschaltbar unter Einstellungen → „Über Lamella“) | nichts außer der Anfrage nach einer Datei; keine Version, keine Kennung | GitHub |
 | Update installieren | nichts außer der Anfrage nach der Datei der neuen Version | GitHub |
-| Zotero | Anfragen an Zotero auf deinem eigenen Mac | niemand außerhalb |
+| Zotero | Anfragen an Zotero auf deinem eigenen Rechner | niemand außerhalb |
 
-Mit einer KI auf dem eigenen Mac verlässt auch dabei nichts deinen Computer.
+Mit einer KI auf dem eigenen Rechner verlässt auch dabei nichts deinen Computer.
 
 ## Was ihr selbst weitergebt
 

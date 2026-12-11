@@ -16,10 +16,10 @@ Unter **Einstellungen → KI-Unterstützung**:
 | KI-Vorschläge | schaltet die Knöpfe auf der Screening-Seite und im Formular ein |
 | Adresse | die Adresse einer OpenAI-kompatiblen Schnittstelle, etwa `http://localhost:11434/v1` für Ollama |
 | Modell | der Name, wie ihn der Dienst erwartet |
-| API-Schlüssel | liegt im Schlüsselbund des Macs, nicht in den Einstellungen. Ein lokales Modell braucht meist keinen. |
+| API-Schlüssel | liegt im Schlüsselbund des Macs bzw. in der Anmeldeinformationsverwaltung von Windows, nicht in den Einstellungen. Ein lokales Modell braucht meist keinen. |
 | Verbindung testen | schickt eine kurze Probe |
 
-Mit einem Modell auf dem eigenen Mac (Ollama, LM Studio) verlässt nichts deinen Computer.
+Mit einem Modell auf dem eigenen Rechner (Ollama, LM Studio) verlässt nichts deinen Computer.
 
 ## Vorschlag im Screening
 

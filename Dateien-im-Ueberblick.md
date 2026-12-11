@@ -2,7 +2,7 @@
 
 > **Kurz gesagt**
 > - Lamella speichert alles in einem Ordner auf deinem Computer. Jedes Review ist eine eigene Datei. Diese Dateien sind **nicht verschlüsselt**; geschützt sind sie nur durch deinen Mac (Anmeldung, FileVault).
-> - Verschlüsselt sind dein privater Schlüssel (im Schlüsselbund), deine Sicherung (`.ortkey`) und alles, was ihr austauscht (`.ortpkg`, `.ortvotes`, Dateien im gemeinsamen Ordner).
+> - Verschlüsselt sind dein privater Schlüssel (im Schlüsselbund des Macs bzw. in der Anmeldeinformationsverwaltung von Windows), deine Sicherung (`.ortkey`) und alles, was ihr austauscht (`.ortpkg`, `.ortvotes`, Dateien im gemeinsamen Ordner).
 > - Signiert ist jede Entscheidung im Log. Die Signatur zeigt, wer etwas entschieden hat und dass niemand es nachträglich geändert hat. Sie verbirgt nichts.
 > - Lamella schreibt keine Protokolldateien und sendet keine Nutzungsdaten.
 
@@ -10,13 +10,13 @@ Diese Seite listet jede Art von Datei, die Lamella anlegt oder liest: wozu sie d
 
 ## Der Datenordner
 
-Auf dem Mac: `~/Library/Application Support/org.openreviewtool.desktop/`. Die Entwicklungsfassung „Lamella Dev“ hat einen eigenen Ordner (`…desktop.dev/`) und einen eigenen Eintrag im Schlüsselbund.
+Auf dem Mac: `~/Library/Application Support/org.openreviewtool.desktop/`. Unter Windows: `%APPDATA%\org.openreviewtool.desktop\`. Die Entwicklungsfassung „Lamella Dev“ hat einen eigenen Ordner (`…desktop.dev`) und einen eigenen Eintrag im Schlüsselbund bzw. in der Anmeldeinformationsverwaltung.
 
 | Datei | Wozu | Aufbau | Was darin steht | Schutz |
 |---|---|---|---|---|
 | `identity.json` | deine Identität | JSON: ID, Name, öffentlicher Schlüssel | dein Name, deine ID (eine zufällige Kennung) | lesbar |
-| privater Schlüssel | signiert deine Entscheidungen | Ed25519-Schlüssel | dein geheimer Schlüssel | im **Schlüsselbund** des Macs (Dienst `open-review-tool`, bei Lamella Dev `open-review-tool-dev`), nie als Datei |
-| Schlüssel der KI | Zugang zu deinem KI-Dienst | Text | der API-Schlüssel | im **Schlüsselbund** (Konto `ai-api-key`), nie in den Einstellungen |
+| privater Schlüssel | signiert deine Entscheidungen | Ed25519-Schlüssel | dein geheimer Schlüssel | im **Schlüsselbund** des Macs bzw. in der **Anmeldeinformationsverwaltung** von Windows (Dienst `open-review-tool`, bei Lamella Dev `open-review-tool-dev`), nie als Datei |
+| Schlüssel der KI | Zugang zu deinem KI-Dienst | Text | der API-Schlüssel | im **Schlüsselbund** bzw. in der **Anmeldeinformationsverwaltung** (Konto `ai-api-key`), nie in den Einstellungen |
 | `settings.json` | Einstellungen der App | JSON | Sprache, Darstellung, Tastenkürzel, Adresse, Modell und Prompts der KI, Ordner für Exporte und Pakete, Adresse des Zeitstempeldienstes | lesbar |
 | `key-access`, `support.json`, `update.json` | Merkzettel der App: ob der Hinweis zum Schlüsselbund kam, wann die Frage nach Unterstützung kommt, welche Version schon angekündigt wurde | Text bzw. JSON | nichts Persönliches | lesbar |
 | `reviews/<ID>.ortreview` | **ein Review** (mit `-wal` und `-shm`, solange es offen ist) | SQLite-Datenbank, siehe unten | Einträge mit Abstracts, alle Entscheidungen und Notizen, Namen der Mitglieder | **nicht verschlüsselt**; jedes Ereignis signiert |
@@ -24,9 +24,9 @@ Auf dem Mac: `~/Library/Application Support/org.openreviewtool.desktop/`. Die En
 | `thesauri/<Name>.sqlite` | geladene Standard-Thesauri (MeSH, AGROVOC, GEMET) | SQLite: Begriffe, Bezeichnungen, Definitionen, Ober- und Unterbegriffe | öffentliche Vokabulare; dazu der Name der Datei, falls du sie selbst gewählt hast | lesbar |
 | `beispiele/` | PDFs der Beispiel-Reviews | PDF | nur Erfundenes | lesbar |
 
-Außerdem legt die Oberfläche Daten im Speicher des Systems ab (`~/Library/WebKit/org.openreviewtool.desktop/`): nur die erkannte Tastaturbelegung.
+Außerdem legt die Oberfläche Daten im Speicher des Systems ab (Mac: `~/Library/WebKit/org.openreviewtool.desktop/`, Windows: `%LOCALAPPDATA%\org.openreviewtool.desktop\`): nur die erkannte Tastaturbelegung.
 
-**Gelöschte Reviews** kommen in den Papierkorb des Macs, lesbar wie zuvor, bis du ihn leerst.
+**Gelöschte Reviews** kommen in den Papierkorb, lesbar wie zuvor, bis du ihn leerst.
 
 ### Was in einer Review-Datei steht
 
@@ -48,7 +48,7 @@ Die Ereignisse sind so verkettet: Der Hash ist SHA-256 über das Ereignis in ein
 | Datei | Wozu | Aufbau | Lesbar | Verschlüsselt |
 |---|---|---|---|---|
 | `.ortid` | Identitätsdatei, schickst du der Leitung | JSON | Name, ID, öffentlicher Schlüssel | nichts; nicht geheim |
-| `.ortkey` | Sicherung deiner Identität, für einen neuen Mac | JSON | Name, ID, öffentlicher Schlüssel | der **private Schlüssel**: XSalsa20-Poly1305, Schlüssel aus deinem Passwort mit Argon2id (64 MiB, 3 Durchgänge). Passwort mindestens 10 Zeichen, nirgends gespeichert. Reviews sind nicht enthalten. |
+| `.ortkey` | Sicherung deiner Identität, für einen neuen Rechner | JSON | Name, ID, öffentlicher Schlüssel | der **private Schlüssel**: XSalsa20-Poly1305, Schlüssel aus deinem Passwort mit Argon2id (64 MiB, 3 Durchgänge). Passwort mindestens 10 Zeichen, nirgends gespeichert. Reviews sind nicht enthalten. |
 | `.ortpkg` | Paket der Leitung an ein Mitglied | Umschlag (JSON) mit verschlüsseltem Inhalt | nur die IDs von Review, Absender und Empfänger und die Art der Datei | der **ganze Inhalt**: gepackt (gzip) und als *sealed box* nur für die empfangende Person verschlüsselt (X25519, XSalsa20-Poly1305) |
 | `.ortvotes` | Rückmeldung eines Mitglieds an die Leitung | wie `.ortpkg` | wie `.ortpkg` | wie `.ortpkg`, nur für die Leitung |
 | `…ortx` im gemeinsamen Ordner | dasselbe automatisch über einen geteilten Ordner | wie `.ortpkg`; Name `<Review>.<von>.<an>.<pkg/votes>.ortx` | IDs im Namen und im Umschlag; wer den Ordner betreibt, sieht, wann sich etwas ändert | wie `.ortpkg` |
@@ -104,7 +104,7 @@ Einstellungen, Ordnerpfade, Schlüssel der KI, Vektoren, Thesaurus-Indizes, das 
 
 ## Worauf du achten solltest
 
-- **Schütze deinen Mac.** Review-Dateien und gelöschte Reviews im Papierkorb sind lesbar, mit Abstracts, Namen und allen Entscheidungen. FileVault verschlüsselt die ganze Platte.
+- **Schütze deinen Rechner.** Review-Dateien und gelöschte Reviews im Papierkorb sind lesbar, mit Abstracts, Namen und allen Entscheidungen. FileVault verschlüsselt die ganze Platte.
 - **Exporte und Berichte sind lesbar.** Gib eine CSV mit Stimmen nur weiter, wenn die Namen darin hingehören.
 - **Verschicke Pakete ruhig per Mail oder Cloud.** Sie sind verschlüsselt; sichtbar sind dort nur IDs.
 - **Lies Notizen und markierte Stellen**, bevor du ein Reproduktionspaket veröffentlichst.
