@@ -28,7 +28,7 @@ Welche Bibliothek verknüpft ist und welcher Anhang zu welchem Eintrag gehört, 
 
 Hat die Leitung eine **Gruppenbibliothek** verknüpft, liest Lamella bei jedem Mitglied aus dessen eigenem Zotero. Einmal einrichten:
 
-1. **Zotero 7** installieren und mit deinem Zotero-Konto anmelden (Einstellungen → Synchronisierung).
+1. **Zotero** installieren (Version 7 oder neuer, also auch die aktuelle) und mit deinem Zotero-Konto anmelden (Einstellungen → Synchronisierung).
 2. **Der Gruppe beitreten:** Die Leitung lädt dich auf zotero.org in die Gruppe ein; nimm die Einladung an. Nach dem nächsten Synchronisieren erscheint die Gruppe links in Zotero.
 3. **Dateien laden lassen:** Unter Einstellungen → Synchronisierung → Dateisynchronisierung für Gruppen „Dateien herunterladen: **beim Synchronisieren**“ wählen. Bei „nach Bedarf“ liegt ein PDF erst auf deinem Mac, wenn du es in Zotero einmal geöffnet hast; Lamella meldet sonst „Zotero hat für diesen Anhang keine lokale Datei.“
 4. **Schnittstelle einschalten:** Einstellungen → Erweitert → „Anderen Anwendungen auf diesem Computer erlauben, mit Zotero zu kommunizieren“.
