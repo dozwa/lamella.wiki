@@ -5,7 +5,7 @@
 > - Von sich aus fragt die App nur nach Updates (abschaltbar). Jeder andere Abruf geschieht erst, wenn du die Funktion auslöst oder den Dienst eingerichtet hast.
 > - Geplant ist eine Nutzungsstatistik und, freiwillig, das Teilen von Nutzungsdaten ohne Inhalte (siehe unten). Noch ist nichts davon eingebaut.
 
-Die verbindliche Fassung ist die [Datenschutzerklärung](https://github.com/dozwa/lamella/blob/main/docs/DATENSCHUTZ.md) im Repository ([English](https://github.com/dozwa/lamella/blob/main/docs/PRIVACY.md)). Diese Seite fasst sie zusammen.
+Die verbindliche Fassung ist die [Datenschutzerklärung](https://github.com/dozwa/lamella/blob/main/docs/DATENSCHUTZ.md) im Repository ([English](https://github.com/dozwa/lamella/blob/main/docs/PRIVACY.md)). Diese Seite fasst sie zusammen. Welche Dateien Lamella anlegt und was davon verschlüsselt ist, steht unter [[Dateien im Überblick|Dateien-im-Ueberblick]].
 
 ## Was wohin geht
 
