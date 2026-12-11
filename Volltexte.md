@@ -26,7 +26,22 @@ Welche Bibliothek verknüpft ist und welcher Anhang zu welchem Eintrag gehört, 
 
 ### Im Team: Volltexte aus einer Zotero-Gruppe
 
-Hat die Leitung eine **Gruppenbibliothek** verknüpft, liest Lamella bei jedem Mitglied aus dessen eigenem Zotero. Einmal einrichten:
+Liegen die PDFs in einer **Gruppenbibliothek** von Zotero, liest Lamella bei jedem Mitglied aus dessen eigenem Zotero. Die Gruppe selbst verwaltet ihr in Zotero, nicht in Lamella. Die Zotero-Hilfe erklärt das im Detail: [Gruppen](https://www.zotero.org/support/groups), [Synchronisierung](https://www.zotero.org/support/sync), [Speicherplatz](https://www.zotero.org/support/storage).
+
+#### Für die Leitung
+
+1. **Gruppe anlegen:** in Zotero über Datei → Neue Bibliothek → „Neue Gruppe …“ oder auf zotero.org über [„Create a New Group“](https://www.zotero.org/groups/new). Für ein Review passt eine **private** Gruppe: Nur Mitglieder sehen sie.
+2. **Rechte festlegen** in den [Einstellungen der Gruppe](https://www.zotero.org/support/groups#library_settings): Wer die Bibliothek lesen und bearbeiten darf und wer Dateien bearbeiten darf. Für das Screening reicht Lesen; wer beim Beschaffen hilft, braucht Schreibrechte.
+3. **Mitglieder einladen** über „Members Settings“ der Gruppe. Jedes Mitglied braucht ein eigenes Zotero-Konto.
+4. **Speicherplatz einplanen:** Die PDFs einer Gruppe zählen zum Speicher der Person, der die Gruppe gehört. Kostenlos sind 300 MB; für viele Volltexte braucht es meist ein [größeres Speicherpaket](https://www.zotero.org/storage). WebDAV synchronisiert keine Gruppenbibliotheken.
+5. **PDFs ablegen,** am besten in einer eigenen Sammlung für das Review (etwa „Volltext-Screening“), jeweils als Anhang am passenden Eintrag.
+6. **In Lamella verknüpfen:** Unter „Volltexte“ mit „Bibliothek wählen“ die Gruppe und die Sammlung wählen, die Vorschläge prüfen und bestätigen. Verknüpfung und Zuordnung kommen mit dem nächsten Paket zu den Mitgliedern.
+
+Kommen später PDFs dazu (Fernleihe), legst du sie in derselben Sammlung ab, ordnest sie in Lamella zu und schickst ein neues Paket. Ersetzt du ein schon zugeordnetes PDF, ordne es neu zu: Lamella erkennt die geänderte Datei an der Prüfsumme.
+
+#### Für Mitglieder
+
+Einmal einrichten:
 
 1. **Zotero** installieren (Version 7 oder neuer, also auch die aktuelle) und mit deinem Zotero-Konto anmelden (Einstellungen → Synchronisierung).
 2. **Der Gruppe beitreten:** Die Leitung lädt dich auf zotero.org in die Gruppe ein; nimm die Einladung an. Nach dem nächsten Synchronisieren erscheint die Gruppe links in Zotero.
