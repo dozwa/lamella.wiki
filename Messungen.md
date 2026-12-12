@@ -2,7 +2,7 @@
 
 > **Kurz gesagt**
 > - Dublettenerkennung und Relevanzsortierung sind an öffentlichen Datensätzen mit bekannter Antwort gemessen.
-> - Dubletten: In fünf Datensätzen von ASySD findet Lamella mit „Standard“ 93 % der Dubletten von selbst (exakt oder „sicher“), mit den geprüften Paaren 99,3 %. Verloren gehen 17 von 114.033 Studien.
+> - Dubletten: In fünf Datensätzen von ASySD findet Lamella mit „Standard“ 93 % der Dubletten von selbst (exakt oder „sicher“), mit den geprüften Paaren 99,3 %. Verloren gehen 15 von 114.033 Studien.
 > - Relevanzsortierung: Sie rechnet genau wie ASReview (gleiche Reihenfolge in allen 25 Läufen) und spart im Mittel 60 % der Sichtung bis 95 % der Einschlüsse.
 
 Diese Seite sagt, wie gut zwei Verfahren in Lamella arbeiten und wie man es nachrechnet. Die Zahlen gelten für Version 0.5.6 (Dubletten) und für die Sortierverfahren mit den genannten Versionen; eine andere Version kann anders rechnen und nennt das im Methodentext.
@@ -52,12 +52,12 @@ Die Messung hat einen Fehler aufgedeckt: Eine gleiche DOI galt bisher allein als
 | Diabetes | 89 (0) | 71 (45) | 0,967 | 0,998 | 1,0000 | 25 ms |
 | Neuroimaging | 66 (0) | 76 (55) | 0,947 | 0,986 | 0,9991 | 68 ms |
 | Cardiac | 461 (0) | 561 (443) | 0,863 | 0,988 | 1,0000 | 224 ms |
-| SRSR | 547 (5) | 977 (667) | 0,955 | 0,992 | 0,9999 | 1,6 s |
+| SRSR | 543 (1) | 981 (667) | 0,955 | 0,992 | 0,9999 | 1,6 s |
 | Depression | 5.618 (7) | 2.464 (1.176) | 0,904 | 0,995 | 0,9999 | 2,2 s |
 
-Alle fünf zusammen: Sensitivität 0,930 mit den sicheren Paaren allein, 0,993 mit den geprüften; Spezifität 0,9999 (17 von 114.033 Studien verloren: 7 beim Import, 10 durch falsche sichere Paare). Zum Vergleich berichten Hair et al. für die automatische Entfernung von ASySD eine Sensitivität von 0,973 und eine Spezifität von 0,999. Lamella entfernt nie selbst; die Leitung bestätigt die sicheren Paare und entscheidet die übrigen.
+Alle fünf zusammen: Sensitivität 0,930 mit den sicheren Paaren allein, 0,993 mit den geprüften; Spezifität 0,9999 (15 von 114.033 Studien verloren: 7 beim Import, 8 durch falsche sichere Paare). Zum Vergleich berichten Hair et al. für die automatische Entfernung von ASySD eine Sensitivität von 0,973 und eine Spezifität von 0,999. Lamella entfernt nie selbst; die Leitung bestätigt die sicheren Paare und entscheidet die übrigen.
 
-Die 12 falschen „sicheren“ Paare sind zwei Arten von Fällen: Versionen desselben Cochrane-Reviews (.pub2 und .pub3, ein Jahr auseinander), die der Goldstandard als verschiedene Studien zählt, und Paare mit gleichem Titel, gleichen Autoren, gleicher Zeitschrift, gleichem Band und gleicher Seite, die nach Augenschein derselbe Artikel und im Goldstandard getrennt sind.
+Von den 8 falschen „sicheren“ Paaren sind 7 Paare mit gleichem Titel, gleichen Autoren, gleicher Zeitschrift, gleichem Band und gleicher Seite, die nach Augenschein derselbe Artikel und im Goldstandard getrennt sind; eines sind zwei Versionen eines Cochrane-Reviews aus demselben Jahr, von denen nur eine eine DOI trägt. Versionen eines Cochrane-Reviews aus verschiedenen Jahren stuft Lamella nie als sicher ein; vorher waren das 4 weitere falsche Paare.
 
 ### Die drei Einstellungen im Vergleich
 
@@ -65,9 +65,9 @@ Summen über alle fünf Datensätze:
 
 | Einstellung | nur sichere: Sensitivität | mit geprüften: Sensitivität | Paare zum Prüfen | Studien verloren |
 |---|---|---|---|---|
-| Vorsichtig | 0,917 | 0,989 | 3.341 | 16 |
-| Standard | 0,930 | 0,993 | 4.149 | 17 |
-| Gründlich | 0,930 | 0,993 | 5.259 | 17 |
+| Vorsichtig | 0,917 | 0,989 | 3.344 | 15 |
+| Standard | 0,930 | 0,993 | 4.153 | 15 |
+| Gründlich | 0,930 | 0,993 | 5.263 | 15 |
 
 „Gründlich“ legt mehr Paare zum Prüfen vor, fand in diesen Datensätzen aber kaum mehr Dubletten. Es lohnt sich vor allem bei Daten mit vielen Tippfehlern oder unvollständigen Feldern.
 
