@@ -40,6 +40,7 @@ Unter jedem Paar steht in einer Zeile, was jedes Feld sagt („Autoren 100 % · 
 
 - Der vorgeschlagene Eintrag, der bleiben soll, steht immer links; **„Vorschlag übernehmen“** ist der Hauptknopf.
 - Nach einer Entscheidung sind die Knöpfe kurz gesperrt, damit ein zweiter Klick nicht schon das nächste Paar entscheidet.
+- Die Paare zum Prüfen stehen so geordnet, dass oben steht, was die Felder am meisten stützen. Die Tasten **1**, **2** und **3** entscheiden das oberste Paar wie die drei Knöpfe (Vorschlag übernehmen, rechten behalten, keine Dublette).
 - **„Alle … sicheren Paare bestätigen“** entscheidet die sicheren Paare auf einmal und zeigt vorher, welche es sind. Die Paare zum Prüfen bleiben dir.
 
 ### Regeln für Vorschläge und Expertenmodus

@@ -59,6 +59,20 @@ Alle fünf zusammen: Sensitivität 0,930 mit den sicheren Paaren allein, 0,993 m
 
 Von den 8 falschen „sicheren“ Paaren sind 7 Paare mit gleichem Titel, gleichen Autoren, gleicher Zeitschrift, gleichem Band und gleicher Seite, die nach Augenschein derselbe Artikel und im Goldstandard getrennt sind; eines sind zwei Versionen eines Cochrane-Reviews aus demselben Jahr, von denen nur eine eine DOI trägt. Versionen eines Cochrane-Reviews aus verschiedenen Jahren stuft Lamella nie als sicher ein; vorher waren das 4 weitere falsche Paare.
 
+### Reihenfolge der Paare zum Prüfen
+
+Die Paare zum Prüfen stehen nach dem, was die Felder für sie sagen: je Feld, das passt, ein Punkt mehr, je Feld, das dagegen spricht, zwei Punkte weniger; bei Gleichstand nach Titelähnlichkeit. Gemessen als AUC, also wie wahrscheinlich eine echte Dublette vor einem Nicht-Paar steht:
+
+| Datensatz | nach Titelähnlichkeit | nach Feldern |
+|---|---|---|
+| Diabetes | 0,60–0,86 | 0,98–0,99 |
+| Neuroimaging | 0,29–0,60 | 0,98–0,99 |
+| Cardiac | 0,61–0,86 | 0,995–0,998 |
+| SRSR | 0,45–0,64 | 0,95 |
+| Depression | 0,77–0,95 | 0,95–0,97 |
+
+(Spanne über die drei Einstellungen.) Wer die Liste von oben abarbeitet, entscheidet also zuerst fast nur Dubletten und weiter unten fast nur verschiedene Arbeiten.
+
 ### Die drei Einstellungen im Vergleich
 
 Summen über alle fünf Datensätze:
