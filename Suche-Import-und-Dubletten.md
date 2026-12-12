@@ -23,7 +23,14 @@ Im Bereich **Import**:
 
 1. Suche und Version wählen, zu der die Datei gehört. Eine gerade angelegte Suche ist schon vorgewählt.
 2. Herkunft wählen (Datenbank, Register, Zitationssuche, andere Quelle).
-3. Datei wählen: **RIS**, **BibTeX** oder **PubMed (nbib)**.
+3. Datei wählen: **RIS**, **BibTeX** oder **PubMed (nbib)**, ab Version 0.6.1 auch **EndNote XML** (in EndNote: Datei → Exportieren, Dateityp XML).
+
+Ab Version 0.6.1 gibt es zwei weitere Wege:
+
+- **Aus der Literaturverwaltung übernehmen:** Ist eine Bibliothek verknüpft (Zotero, EndNote, Citavi, JabRef oder ein Export, siehe [[Volltexte]]), übernimmt „Aus … übernehmen“ ihre Einträge mit Titel, Autoren, Jahr, Zeitschrift, Abstract, DOI und Schlagwörtern als Import, mit der gewählten Suche oder Quelle. Bei Zotero ist es die verknüpfte Bibliothek oder Sammlung, sonst immer die ganze Bibliothek.
+- **Eintrag von Hand anlegen:** für einen einzelnen Fund ohne Datei, etwa aus der Handsuche. Nur der Titel ist Pflicht.
+
+RIS- und BibTeX-Exporte nennen oft die PDF zu einem Eintrag. Lamella merkt sich diese Verweise beim Import auf deinem Rechner und schlägt die Dateien später im Bereich „Volltexte“ vor; ins Log und an das Team gehen die Pfade nicht.
 
 Einträge mit gleicher DOI oder gleichem Titel und Jahr erkennt der Import als Dublette und screent sie nicht. Ab Version 0.6.0 gilt das nur, wenn nichts widerspricht: Ein anderer Titel bei gleicher DOI (Kongressbände geben oft allen Abstracts eines Supplements dieselbe DOI), Jahre mehr als eines auseinander oder eine andere erste Seite machen daraus ein Paar zum Prüfen.
 

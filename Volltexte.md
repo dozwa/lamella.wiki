@@ -1,10 +1,11 @@
 # Volltexte
 
 > **Kurz gesagt**
-> - Volltexte bleiben, wo sie sind: in einem **Ordner** auf deinem Rechner oder in **Zotero**. Die App liest sie und ändert sie nie.
+> - Volltexte bleiben, wo sie sind: in einem **Ordner** auf deinem Rechner oder in deiner **Literaturverwaltung**. Die App liest sie und ändert sie nie.
+> - Ab Version 0.6.1 liest Lamella neben Zotero auch EndNote, Citavi und JabRef direkt und bei jedem anderen Programm einen Export. **Erprobt ist bisher nur Zotero;** EndNote, Citavi und JabRef sind als experimentell gekennzeichnet.
 > - Jeder Eintrag bekommt einen Status: beschafft, nicht beschaffbar oder offen.
 > - Das Volltext-Screening öffnet sich erst, wenn kein Eintrag mehr offen ist. Die Leitung kann es mit Begründung früher freigeben.
-> - Liegen die PDFs in einer Zotero-Gruppe, braucht jedes Mitglied die Gruppe in seinem eigenen Zotero.
+> - Liegen die PDFs in einer Zotero-Gruppe, braucht jedes Mitglied die Gruppe in seinem eigenen Zotero. Ohne gemeinsame Bibliothek verteilt die Leitung die Volltexte als Datei.
 
 ![Der Bereich Volltexte](images/volltexte.png)
 
@@ -18,9 +19,32 @@ Alle Einträge, die nach Titel und Abstract eingeschlossen wurden. Die Zahlen ob
 2. **„Im Ordner suchen“** schlägt zu jedem Eintrag passende Dateien vor (nach DOI, Autor, Jahr, Titel im Dateinamen). Du bestätigst jede Zuordnung.
 3. Die App merkt sich die Prüfsumme der Datei. **„Dateien prüfen“** zeigt, ob eine Datei fehlt oder sich geändert hat.
 
-## Aus Zotero
+## Aus der Literaturverwaltung (ab Version 0.6.1)
 
-„Bibliothek wählen“ liest über die lokale Schnittstelle von Zotero (ab Version 7; in den Zotero-Einstellungen unter „Erweitert“ einschalten). Die App ordnet Einträge und ihre PDF-Anhänge zu. Sie schreibt nichts nach Zotero.
+Die Gruppe **„Literaturverwaltung“** gilt für jedes Programm. **„Verknüpfen …“** öffnet einen Dialog: Programm wählen, die Hinweise lesen, verknüpfen. **„Dateien suchen“** liest danach alles Verknüpfte neu und schlägt zu den offenen Einträgen die Dateien vor; du bestätigst jede Zuordnung. Kommen später PDFs dazu, suchst du einfach noch einmal. Am besten verknüpfst du die Literaturverwaltung schon in der Einrichtung, im Schritt „Literaturverwaltung“ (siehe [[Ein Review einrichten|Ein-Review-einrichten]]).
+
+| Programm | Was du wählst | Zu beachten |
+|---|---|---|
+| **Zotero** | Bibliothek oder Sammlung, über Zoteros lokale Schnittstelle | Zotero muss laufen. Verknüpfen kann nur die Leitung. |
+| **EndNote** (experimentell) | die Bibliothek `.enl` (auf dem Mac auch `.enlp`); der Ordner `.Data` muss daneben liegen | Ab EndNote X9.3. **EndNote schließen,** solange Lamella liest. Ältere Bibliotheken und `.enlx`: in EndNote als XML exportieren und über „Anderes Programm“ wählen. |
+| **Citavi** 6 und 7 (experimentell) | das Projekt `.ctv6`; die Anhänge liegen daneben in „Citavi Attachments“ | Auf Mac und Linux und für Cloud-Projekte: in Citavi über Datei → Dieses Projekt → „Archivkopie erstellen“ ein Archiv `.ctv6archive` erzeugen und das wählen. Ein Archiv ist ein Stand von einem Tag; nach neuen PDFs erzeugst du ein neues. |
+| **JabRef** (experimentell) | die Bibliothek `.bib` | Lamella sucht die Dateien in den Ordnern, die JabRef in der Bibliothek festhält, und neben der Datei. |
+| **Anderes Programm** | einen Export als RIS, BibTeX oder EndNote XML, mit Anhängen oder Dateipfaden | Mendeley, Paperpile, Papers und RefWorks nennen im Export keine brauchbaren Pfade: Lege die PDFs in den Ordner und nutze „Im Ordner suchen“. |
+
+„Experimentell“ heißt: Das direkte Lesen ist an nachgebauten Dateien und wenigen offenen Beispielen geprüft, noch nicht an echten Bibliotheken mit PDFs. Prüfe die Vorschläge, bevor du sie bestätigst, und melde über „Fehler melden“, was nicht stimmt.
+
+**Wo die PDF danach liegt,** hängt davon ab, wer verknüpft hat:
+
+- **Die Leitung verknüpft EndNote, Citavi oder JabRef:** Die Bibliothek gilt dann für das Team, wie eine Zotero-Bibliothek. Die PDFs bleiben in der Bibliothek. Im Log stehen das Programm, der Dateiname der Bibliothek, je Volltext der Pfad innerhalb der Bibliothek und die Prüfsumme, aber kein Pfad deines Rechners. Jedes Mitglied verknüpft seine eigene Kopie derselben Bibliothek und liest die Volltexte direkt daraus; eine andere Datei unter demselben Namen fällt an der Prüfsumme auf.
+- **Sonst** (ein Mitglied verknüpft für sich, oder es ist ein Export): Liegt die Datei im verknüpften Ordner, wird sie dort zugeordnet. Liegt sie woanders, kopiert **„In den Volltext-Ordner kopieren und zuordnen“** sie hinein, als „Autor - Jahr - Titel.pdf“. Das Original bleibt unberührt.
+
+Wer noch Version 0.6.0 nutzt, kann ein Review mit einer so für das Team verknüpften Bibliothek erst nach dem Update einlesen.
+
+Aus der verknüpften Literaturverwaltung lassen sich auch die **Einträge** selbst übernehmen, siehe [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]].
+
+### Zotero
+
+„Verknüpfen …“ (bis Version 0.6.0 „Bibliothek wählen“ in einer eigenen Gruppe „Zotero“) liest über die lokale Schnittstelle von Zotero (ab Version 7; in den Zotero-Einstellungen unter „Erweitert“ einschalten). Die App ordnet Einträge und ihre PDF-Anhänge zu. Sie schreibt nichts nach Zotero.
 
 Welche Bibliothek verknüpft ist und welcher Anhang zu welchem Eintrag gehört, steht im Log und kommt mit jedem Paket zu den anderen. Die PDFs selbst gehen nicht mit.
 
@@ -53,7 +77,17 @@ Danach öffnest du das Paket der Leitung wie gewohnt; im Volltext-Screening steh
 
 Lamella vergleicht jede Datei mit der Prüfsumme, die beim Zuordnen gespeichert wurde. Hat jemand das PDF in Zotero ersetzt, zeigt die App das an, statt eine andere Fassung zu öffnen. Die Leitung ordnet die neue Datei dann neu zu und schickt ein neues Paket.
 
-Nur Mitglieder der Gruppe kommen an die PDFs. Wer ohne Zotero arbeitet, bekommt die Dateien auf anderem Weg und verknüpft sie über einen Ordner (siehe oben).
+Nur Mitglieder der Gruppe kommen an die PDFs. Wer ohne Zotero arbeitet, bekommt die Dateien auf anderem Weg: über einen geteilten Ordner oder als Datei von der Leitung (siehe unten).
+
+## Im Team verteilen (ab Version 0.6.1)
+
+Ohne gemeinsame Bibliothek und ohne geteilten Ordner packt die Leitung die beschafften Volltexte in **eine verschlüsselte Datei** (`.ortfiles`):
+
+1. **Leitung:** Gruppe „Im Team verteilen“ → Empfänger wählen (oder alle) → **„Datei erstellen …“**. „Nur noch nicht verschickte“ packt nur, was seit der letzten Datei dazugekommen ist.
+2. Die Datei auf einem beliebigen Weg weitergeben. Öffnen kann sie nur, wer als Empfänger genannt ist.
+3. **Mitglied:** erst das aktuelle Paket einlesen, dann **„Datei einlesen …“**. Lamella prüft jede PDF gegen die Prüfsumme im Log und legt sie in den Datenordner der App. Danach brauchst du weder Ordner noch Literaturverwaltung.
+
+Ob du Volltexte im Team teilen darfst, hängt von Lizenz und Land ab; die Verantwortung liegt bei dir. Lamella verschickt nichts von selbst.
 
 ## Nicht beschaffbar
 

@@ -42,9 +42,10 @@ Beim Anlegen sagt jeder Typ in Alltagssprache, wann er passt. Weißt du es nicht
 3. **Team.** Mitglieder über ihre Identitätsdateien aufnehmen und Rollen vergeben. Siehe [[Im Team arbeiten|Im-Team-arbeiten]].
 4. **Kriterien.** Ein- und Ausschlusskriterien mit Kürzel (I1, E1 …), nach dem Schema der Vorlage (etwa Population, Concept, Context). Die Kürzel der Ausschlusskriterien sind später die Ausschlussgründe. Ein neues Kriterium steht hinter dem letzten seiner Art. Gehst du mit ungespeicherten Kriterien auf „Weiter“, fragt der Assistent nach.
 5. **Teilmengen** (optional). Eine Stufe in Teile aufteilen und Personen zuweisen.
-6. **Suche und Import.** Siehe [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]]. Sind die Treffer eingelesen, führt **„Erste Stufe öffnen“** direkt zur ersten Stufe.
-7. **Formulare.** Extraktionsformular und Bewertungsinstrumente. Siehe [[Extraktion und Bewertung|Extraktion-und-Bewertung]].
-8. **Übersicht.** Zeigt, was noch fehlt.
+6. **Literaturverwaltung** (optional, ab Version 0.6.1). Wähle das Programm, mit dem ihr die Literatur verwaltet (Zotero, EndNote, Citavi, JabRef, ein anderes oder keines), verknüpfe die Bibliothek und lege den Ordner für Volltexte fest. Die PDFs kommen meist erst nach dem Screening von Titel und Abstract dazu; ist die Bibliothek verknüpft, findet Lamella sie dann ohne neuen Export. „Einträge übernehmen“ holt Titel, Abstract und die übrigen Angaben aller Einträge gleich ins Review. Siehe [[Volltexte]].
+7. **Suche und Import.** Siehe [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]]. Sind die Treffer eingelesen, führt **„Erste Stufe öffnen“** direkt zur ersten Stufe.
+8. **Formulare.** Extraktionsformular und Bewertungsinstrumente. Siehe [[Extraktion und Bewertung|Extraktion-und-Bewertung]].
+9. **Übersicht.** Zeigt, was noch fehlt.
 
 ## Allein arbeiten
 

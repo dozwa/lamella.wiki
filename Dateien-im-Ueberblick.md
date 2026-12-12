@@ -25,6 +25,7 @@ Auf dem Mac: `~/Library/Application Support/org.openreviewtool.desktop/`. Unter 
 | `embeddings.sqlite` | Vektoren für die semantische Relevanzsortierung | SQLite: Modell, Prüfsumme von Titel und Abstract, Vektor | kein Text, aber die Vektoren lassen ungefähr auf den Inhalt schließen | lesbar |
 | `thesauri/<Name>.sqlite` | geladene Standard-Thesauri (MeSH, AGROVOC, GEMET) | SQLite: Begriffe, Bezeichnungen, Definitionen, Ober- und Unterbegriffe | öffentliche Vokabulare; dazu der Name der Datei, falls du sie selbst gewählt hast | lesbar |
 | `beispiele/` | PDFs der Beispiel-Reviews | PDF | nur Erfundenes | lesbar |
+| `erhalten/<ID>/`, `bibliothek/<ID>/` (ab 0.6.1) | Volltexte, die die Leitung als Datei geschickt hat; ein entpacktes Citavi-Archiv | PDF; Citavi-Projekt mit Anhängen | was in den PDFs und im Projekt steht | lesbar |
 
 Außerdem legt die Oberfläche Daten im Speicher des Systems ab (Mac: `~/Library/WebKit/org.openreviewtool.desktop/`, Windows: `%LOCALAPPDATA%\org.openreviewtool.desktop\`, Linux: im Speicher von WebKitGTK unter dem Namen der App): nur die erkannte Tastaturbelegung.
 
@@ -54,6 +55,7 @@ Die Ereignisse sind so verkettet: Der Hash ist SHA-256 über das Ereignis in ein
 | `.ortpkg` | Paket der Leitung an ein Mitglied | Umschlag (JSON) mit verschlüsseltem Inhalt | nur die IDs von Review, Absender und Empfänger und die Art der Datei | der **ganze Inhalt**: gepackt (gzip) und als *sealed box* nur für die empfangende Person verschlüsselt (X25519, XSalsa20-Poly1305) |
 | `.ortvotes` | Rückmeldung eines Mitglieds an die Leitung | wie `.ortpkg` | wie `.ortpkg` | wie `.ortpkg`, nur für die Leitung |
 | `…ortx` im gemeinsamen Ordner | dasselbe automatisch über einen geteilten Ordner | wie `.ortpkg`; Name `<Review>.<von>.<an>.<pkg/votes>.ortx` | IDs im Namen und im Umschlag; wer den Ordner betreibt, sieht, wann sich etwas ändert | wie `.ortpkg` |
+| `.ortfiles` (ab 0.6.1) | Volltexte von der Leitung an Mitglieder | eine lesbare Kopfzeile (JSON), dann jede PDF einzeln verschlüsselt | IDs von Review, Absender und Empfängern, Zahl der Dateien | nur die genannten Empfänger |
 
 **Was in einem Paket steckt** (entschlüsselt): Titel des Reviews, die Namen aller Mitglieder, alle Einträge mit Abstracts, die Zuordnung zu Stufen und das Log. Solange eine Stufe verblindet ist, fehlen darin die Stimmen der anderen.
 
@@ -96,7 +98,8 @@ Alles, was du exportierst, landet lesbar und unsigniert dort, wo du es speichers
 | Treffer der Suche (RIS, BibTeX, PubMed) | alle Felder in der Tabelle `record`; Name und Prüfsumme der Datei im Log |
 | Entscheidungen aus einem anderen Programm (CSV) | deine Stimmen, mit dem Namen der Datei |
 | KI-Screening von außerhalb (CSV) | Ergebnis, Modell und Prompt-Angabe im Log |
-| Volltexte (PDF) im verknüpften Ordner oder in Zotero | nur Pfad oder Zotero-Schlüssel, Prüfsumme und Größe. Die PDFs werden nie kopiert oder verändert. |
+| Volltexte (PDF) im verknüpften Ordner, in Zotero oder (ab 0.6.1) in einer für das Team verknüpften Bibliothek von EndNote, Citavi oder JabRef | nur Pfad im Ordner, Zotero-Schlüssel oder Pfad innerhalb der Bibliothek, dazu Prüfsumme und Größe. Die PDFs werden nie verändert; kopiert werden sie nur auf deinen Wunsch in den Volltext-Ordner. |
+| Bibliothek einer Literaturverwaltung (`.enl`, `.ctv6`, `.ctv6archive`, `.bib`) oder ein Export, ab 0.6.1 | auf deinem Rechner: wo sie liegt und welche Datei zu welchem Eintrag gehört (Tabelle `meta`). Verknüpft die Leitung, zusätzlich im Log: Programm und Dateiname. Ein Citavi-Archiv wird in den Datenordner entpackt (`bibliothek/`), bis du die Verknüpfung löst. |
 | Thesaurus-Dateien (MeSH, AGROVOC, GEMET) | der Index im Datenordner |
 | `.ortid`, `.ortkey`, `.ortpkg`, `.ortvotes` | siehe oben |
 
