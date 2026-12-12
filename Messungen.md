@@ -1,0 +1,117 @@
+# Messungen
+
+> **Kurz gesagt**
+> - Dublettenerkennung und Relevanzsortierung sind an öffentlichen Datensätzen mit bekannter Antwort gemessen.
+> - Dubletten: In fünf Datensätzen von ASySD findet Lamella mit „Standard“ 93 % der Dubletten von selbst (exakt oder „sicher“), mit den geprüften Paaren 99,3 %. Verloren gehen 17 von 114.033 Studien.
+> - Relevanzsortierung: Sie rechnet genau wie ASReview (gleiche Reihenfolge in allen 25 Läufen) und spart im Mittel 60 % der Sichtung bis 95 % der Einschlüsse.
+
+Diese Seite sagt, wie gut zwei Verfahren in Lamella arbeiten und wie man es nachrechnet. Die Zahlen gelten für Version 0.5.6 (Dubletten) und für die Sortierverfahren mit den genannten Versionen; eine andere Version kann anders rechnen und nennt das im Methodentext.
+
+## Dublettenerkennung
+
+### Datensätze
+
+Die fünf gelabelten Datensätze aus Hair et al. 2023 (*BMC Biology* 21:189, Daten auf OSF unter [osf.io/c9evs](https://osf.io/c9evs/), CC BY 4.0). Jeder Eintrag trägt eine Gruppe: Einträge derselben Gruppe sind derselbe Artikel.
+
+| Datensatz | Einträge | Studien | Dubletten |
+|---|---|---|---|
+| Diabetes | 1.845 | 584 | 1.261 |
+| Neuroimaging | 3.438 | 2.140 | 1.298 |
+| Cardiac | 8.948 | 5.418 | 3.530 |
+| SRSR | 53.001 | 36.146 | 16.855 |
+| Depression | 79.880 | 69.745 | 10.135 |
+
+### Wie gemessen wurde
+
+Die Einträge laufen durch dieselbe Kette wie in der App: erst der exakte Abgleich des Imports, dann die Vorschläge nach der jeweiligen Einstellung. Gezählt wird wie bei ASySD je Eintrag:
+
+- **Sensitivität:** Anteil der Dubletten, die entfernt werden.
+- **Spezifität:** Anteil der Studien, von denen ein Eintrag bleibt. Eine verlorene Studie ist der schwerere Fehler: Sie fehlt dem Review ganz.
+
+Zwei Fälle: Die Leitung bestätigt nur die **sicheren** Paare gesammelt, oder sie entscheidet zusätzlich jedes Paar **zum Prüfen** richtig. Der zweite Fall ist die Obergrenze; die Zahl dieser Paare ist der Aufwand.
+
+Die Autoren stehen in den Datensätzen zusammengeschrieben („Adeli K.Lewis G. F.“) und wurden in die Form eines RIS-Imports gebracht („Adeli, K.; Lewis, G. F.“).
+
+### Der exakte Abgleich beim Import
+
+Die Messung hat einen Fehler aufgedeckt: Eine gleiche DOI galt bisher allein als exakte Dublette. Kongressbände vergeben aber oft eine DOI für alle Abstracts eines Supplements, und aktualisierte Cochrane-Reviews behalten ihre DOI. Ab Version 0.5.6 legt der Import nur zusammen, wenn nichts widerspricht (anderer Titel, Jahre mehr als eines auseinander, andere erste Seite).
+
+| Datensatz | vorher verloren | ab 0.5.6 verloren | Sensitivität des Imports |
+|---|---|---|---|
+| Diabetes | 22 | 0 | 0,898 |
+| Neuroimaging | 9 | 2 | 0,897 |
+| Cardiac | 118 | 0 | 0,733 |
+| SRSR | 267 | 2 | 0,924 |
+| Depression | 29 | 3 | 0,351 |
+| **zusammen** | **445** | **7** | |
+
+### Ergebnis mit „Standard“
+
+| Datensatz | sicher (davon falsch) | zum Prüfen (davon Dubletten) | nur sichere: Sensitivität | mit geprüften: Sensitivität | Spezifität | Zeit |
+|---|---|---|---|---|---|---|
+| Diabetes | 89 (0) | 71 (45) | 0,967 | 0,998 | 1,0000 | 25 ms |
+| Neuroimaging | 66 (0) | 76 (55) | 0,947 | 0,986 | 0,9991 | 68 ms |
+| Cardiac | 461 (0) | 561 (443) | 0,863 | 0,988 | 1,0000 | 224 ms |
+| SRSR | 547 (5) | 977 (667) | 0,955 | 0,992 | 0,9999 | 1,6 s |
+| Depression | 5.618 (7) | 2.464 (1.176) | 0,904 | 0,995 | 0,9999 | 2,2 s |
+
+Alle fünf zusammen: Sensitivität 0,930 mit den sicheren Paaren allein, 0,993 mit den geprüften; Spezifität 0,9999 (17 von 114.033 Studien verloren: 7 beim Import, 10 durch falsche sichere Paare). Zum Vergleich berichten Hair et al. für die automatische Entfernung von ASySD eine Sensitivität von 0,973 und eine Spezifität von 0,999. Lamella entfernt nie selbst; die Leitung bestätigt die sicheren Paare und entscheidet die übrigen.
+
+Die 12 falschen „sicheren“ Paare sind zwei Arten von Fällen: Versionen desselben Cochrane-Reviews (.pub2 und .pub3, ein Jahr auseinander), die der Goldstandard als verschiedene Studien zählt, und Paare mit gleichem Titel, gleichen Autoren, gleicher Zeitschrift, gleichem Band und gleicher Seite, die nach Augenschein derselbe Artikel und im Goldstandard getrennt sind.
+
+### Die drei Einstellungen im Vergleich
+
+Summen über alle fünf Datensätze:
+
+| Einstellung | nur sichere: Sensitivität | mit geprüften: Sensitivität | Paare zum Prüfen | Studien verloren |
+|---|---|---|---|---|
+| Vorsichtig | 0,917 | 0,989 | 3.341 | 16 |
+| Standard | 0,930 | 0,993 | 4.149 | 17 |
+| Gründlich | 0,930 | 0,993 | 5.259 | 17 |
+
+„Gründlich“ legt mehr Paare zum Prüfen vor, fand in diesen Datensätzen aber kaum mehr Dubletten. Es lohnt sich vor allem bei Daten mit vielen Tippfehlern oder unvollständigen Feldern.
+
+### Nachrechnen
+
+Im Repository liegt das Beispiel `dedup_benchmark`:
+
+```bash
+cargo run -p ort-core --release --example dedup_benchmark -- diabetes.json neuroimaging.json …
+```
+
+Eingabe ist je Datensatz eine JSON-Liste mit `gold`, `title`, `authors`, `year`, `journal`, `doi`, `abstract`, `volume`, `issue` und `pages`, umgewandelt aus den CSV-Dateien im Ordner `duplicates_labelled` des OSF-Projekts.
+
+## Relevanzsortierung
+
+### Gegen ASReview
+
+Lamella rechnet die Verfahren von ASReview 3.1 nach (ELAS u4 als „klassisch“ Version 1, ELAS u5 als Version 2). Geprüft auf fünf Datensätzen aus SYNERGY+ 4.0 (Appenzeller-Herzog 2019, Bos 2018, Hall 2011, Muthu 2020, Wolters 2018), je fünf Läufe mit denselben zwei Starteinträgen:
+
+- Die TF-IDF-Merkmale stimmen überein (bei Muthu 2020 drei von 111.709 nicht: Wörter mit kombinierenden Zeichen trennt Rust anders als Python).
+- Die Werte nach denselben Entscheidungen haben eine Rangkorrelation von 1,0.
+- Alle 25 Läufe sichten in derselben Reihenfolge wie ASReview, für u4 wie für u5.
+- Lamella braucht dafür etwa die halbe Zeit.
+
+### Wie viel Sichtung gespart wird
+
+Mittel der 25 Läufe. **WSS@95** ist der Anteil der Einträge, den man nicht sichten muss, um 95 % der Einschlüsse zu finden; **Recall nach 10 %** der Anteil der Einschlüsse, die nach einem Zehntel der Einträge gefunden sind (siehe [[Kennzahlen verstehen|Kennzahlen-verstehen]]).
+
+| Verfahren | WSS@95 | Recall nach 10 % |
+|---|---|---|
+| klassisch, Version 1 (ELAS u4) | 0,569 | 0,64 |
+| klassisch, Version 2 (ELAS u5) | 0,596 | 0,71 |
+| semantisch (Vektoren von `mxbai-embed-large` über Ollama) | 0,607 | 0,77 |
+
+„Semantisch“ ist je nach Datensatz deutlich besser oder etwas schlechter.
+
+### KI-Vorwissen
+
+Beim Verfahren „KI-Vorwissen“ bewertet ein Sprachmodell jeden Eintrag einmal vorab (lokal über Ollama gemessen).
+
+- **Mistral 7B** (0,9 bis 1,7 s je Eintrag): Ohne Starteinträge kam der erste Einschluss im Mittel nach 7,6 statt 21,2 gesichteten Einträgen, bei gleichem WSS@95 (0,592 gegen 0,596).
+- **Qwen 3.5 4B** (0,4 bis 0,8 s je Eintrag) trennt die Einschlüsse besser (AUC 0,68 bis 0,98 je Datensatz).
+- **Version 2** nimmt die Bewertung als zusätzliche Spalte mit Gewicht 0,5 dazu, aber nur, solange sie die bisherigen Entscheidungen mit einer AUC von mindestens 0,70 trennt. Ergebnis: WSS@95 0,681 und Recall nach 10 % 0,76 mit Qwen 4B, 0,630 und 0,73 mit Mistral. Ohne diese Schwelle machten die Bewertungen des 7B-Modells die Sortierung schlechter.
+
+### Nachrechnen
+
+Das Beispiel `ranking_simulate` und das Skript `scripts/ranking-compare.py u4|u5` im Repository wiederholen den Vergleich mit ASReview. Den Test fürs Aufhören prüft ein von Hand gerechneter Wert der hypergeometrischen Verteilung.

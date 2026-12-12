@@ -20,6 +20,7 @@
 **Nachschlagen**
 - [[Glossar|Glossar]]
 - [[Kennzahlen verstehen|Kennzahlen-verstehen]]
+- [[Messungen|Messungen]]
 - [[Datenschutz|Datenschutz]]
 - [[Dateien im Überblick|Dateien-im-Ueberblick]]
 - [[Fragen und Fehler|Fragen-und-Fehler]]

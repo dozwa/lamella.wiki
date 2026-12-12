@@ -3,7 +3,7 @@
 > **Kurz gesagt**
 > - Lamella sucht nicht selbst in Datenbanken. Du hältst fest, **was wo gesucht wurde**, und liest die Treffer als Datei ein.
 > - Jeder Import gehört zu einer Suchversion. Daraus entstehen später die Zahlen im Flussdiagramm und der Suchanhang.
-> - Exakte Dubletten erkennt der Import, ähnliche entscheidest du einzeln.
+> - Exakte Dubletten erkennt der Import, ähnliche schlägt die App vor: sichere auf einmal, die übrigen einzeln.
 
 ## Die Suche festhalten
 
@@ -25,15 +25,36 @@ Im Bereich **Import**:
 2. Herkunft wählen (Datenbank, Register, Zitationssuche, andere Quelle).
 3. Datei wählen: **RIS**, **BibTeX** oder **PubMed (nbib)**.
 
-Einträge mit gleicher DOI oder gleichem Titel und Jahr erkennt der Import als Dublette und screent sie nicht.
+Einträge mit gleicher DOI oder gleichem Titel und Jahr erkennt der Import als Dublette und screent sie nicht. Ab Version 0.5.6 gilt das nur, wenn nichts widerspricht: Ein anderer Titel bei gleicher DOI (Kongressbände geben oft allen Abstracts eines Supplements dieselbe DOI), Jahre mehr als eines auseinander oder eine andere erste Seite machen daraus ein Paar zum Prüfen.
 
 ## Mögliche Dubletten
 
 Was nur ähnlich ist, erscheint darunter als Paar. Du entscheidest je Paar: Dublette (und welcher Eintrag bleibt) oder verschieden. In der JBI-Vorlage öffnet sich der Pilot erst, wenn kein Paar mehr offen ist.
 
+Ab Version 0.5.6 vergleicht Lamella nach dem Vorbild von ASySD (Hair et al. 2023) mehrere Felder: Titel (Jaro-Winkler), Autoren, Jahr, DOI, PMID, Zeitschrift, Band, Heft, erste Seite und Abstract. Jedes Paar trägt eine Stufe:
+
+- **sicher:** Titel und Autoren passen, ein weiteres Feld bestätigt (gleiche DOI oder PMID, zwei von Band, Heft und Seite, Abstract oder Zeitschrift), und nichts spricht dagegen.
+- **prüfen:** ähnlich, aber nicht bestätigt, oder ein Feld spricht dagegen: verschiedene DOI, PMID, Band oder erste Seite, ein Erratum oder Kommentar auf nur einer Seite.
+
+Unter jedem Paar steht in einer Zeile, was jedes Feld sagt („Autoren 100 % · Band = · Abstract fehlt“); was dagegen spricht, ist rot.
+
 - Der vorgeschlagene Eintrag, der bleiben soll, steht immer links; **„Vorschlag übernehmen“** ist der Hauptknopf.
 - Nach einer Entscheidung sind die Knöpfe kurz gesperrt, damit ein zweiter Klick nicht schon das nächste Paar entscheidet.
-- **„Alle … mit gleichem Titel bestätigen“** entscheidet alle Paare mit gleichem Titel auf einmal und zeigt vorher, welche es sind.
+- **„Alle … sicheren Paare bestätigen“** entscheidet die sicheren Paare auf einmal und zeigt vorher, welche es sind. Die Paare zum Prüfen bleiben dir.
+
+### Regeln für Vorschläge und Expertenmodus
+
+Die Leitung wählt über den Paaren, wie streng die App vorschlägt:
+
+| Einstellung | Vorschlag ab Titelähnlichkeit | sicher ab | Autoren passen ab |
+|---|---|---|---|
+| Vorsichtig | 90 % | 98 % | 85 % |
+| Standard (voreingestellt) | 85 % | 95 % | 75 % |
+| Gründlich | 80 % | 95 % | 65 % |
+
+Im **Expertenmodus** stellt die Leitung die Schwellen selbst ein, dazu den größten Abstand der Jahre (voreingestellt 1, weil „online vorab“ und „gedruckt“ oft ein Jahr auseinanderliegen) und welche Felder außer Titel, Jahr, DOI und PMID verglichen werden. Die Regeln gelten für das ganze Team, reisen mit dem Paket und stehen im Methodentext (PRISMA-S Punkt 16). Schon entschiedene Paare bleiben, wie sie sind.
+
+Wie gut das trifft, steht unter [[Messungen|Messungen]]: Mit „Standard“ fand die App in fünf Testdatensätzen 93 % der Dubletten als exakt oder sicher, mit den geprüften Paaren 99,3 %; verloren gingen 17 von 114.033 Studien.
 
 **Dubletten aus anderen Anwendungen:** Hast du schon vor dem Import in Zotero oder EndNote Dubletten entfernt, trägst du die Zahl hier ein. Die App hat diese Einträge nie gesehen; die Zahl erscheint im Flussdiagramm, und der Methodentext sagt, dass sie von der Leitung eingetragen wurde.
 
