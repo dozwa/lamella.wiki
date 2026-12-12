@@ -4,7 +4,7 @@
 > - Lamella speichert alles in einem Ordner auf deinem Computer. Jedes Review ist eine eigene Datei. Diese Dateien sind **nicht verschlüsselt**; geschützt sind sie nur durch deinen Mac (Anmeldung, FileVault).
 > - Verschlüsselt sind dein privater Schlüssel (im Schlüsselbund des Macs bzw. in der Anmeldeinformationsverwaltung von Windows), deine Sicherung (`.ortkey`) und alles, was ihr austauscht (`.ortpkg`, `.ortvotes`, Dateien im gemeinsamen Ordner).
 > - Signiert ist jede Entscheidung im Log. Die Signatur zeigt, wer etwas entschieden hat und dass niemand es nachträglich geändert hat. Sie verbirgt nichts.
-> - Lamella schreibt keine Protokolldateien. Nutzungsdaten sendet es nicht; nur mit deiner Einwilligung ein Lebenszeichen beim Start (siehe [[Datenschutz|Datenschutz]]).
+> - Lamella führt ein technisches Protokoll ohne Inhalte, Namen und Pfade (`diagnostics.log`, abschaltbar). Nutzungszahlen sendet es nur mit deiner Einwilligung, für jeden der drei Teile gesondert (siehe [[Datenschutz|Datenschutz]]).
 
 Diese Seite listet jede Art von Datei, die Lamella anlegt oder liest: wozu sie dient, wie sie aufgebaut ist, was darin steht und was davon verschlüsselt ist. Was über das Netz geht, steht auf der Seite [[Datenschutz|Datenschutz]].
 
@@ -18,8 +18,9 @@ Auf dem Mac: `~/Library/Application Support/org.openreviewtool.desktop/`. Unter 
 | privater Schlüssel | signiert deine Entscheidungen | Ed25519-Schlüssel | dein geheimer Schlüssel | im **Schlüsselbund** des Macs bzw. in der **Anmeldeinformationsverwaltung** von Windows (Dienst `open-review-tool`, bei Lamella Dev `open-review-tool-dev`), nie als Datei |
 | Schlüssel der KI | Zugang zu deinem KI-Dienst | Text | der API-Schlüssel | im **Schlüsselbund** bzw. in der **Anmeldeinformationsverwaltung** (Konto `ai-api-key`), nie in den Einstellungen |
 | `settings.json` | Einstellungen der App | JSON | Sprache, Darstellung, Tastenkürzel, Adresse, Modell und Prompts der KI, Ordner für Exporte und Pakete, Adresse des Zeitstempeldienstes | lesbar |
-| `key-access`, `support.json`, `update.json` | Merkzettel der App: ob der Hinweis zum Schlüsselbund kam, wann die Frage nach Unterstützung kommt, welche Version schon angekündigt wurde | Text bzw. JSON | nichts Persönliches | lesbar |
-| `usage.json` | ob du zum Lebenszeichen beim Start gefragt wurdest | JSON | deine Antwort und, solange du eingewilligt hast, die Zufallsnummer der Installation | lesbar |
+| `key-access`, `support.json`, `update.json`, `terms.json` | Merkzettel der App: ob der Hinweis zum Schlüsselbund kam, wann die Frage nach Unterstützung kommt, welche Version schon angekündigt wurde, welcher Fassung der Bedingungen du wann zugestimmt hast | Text bzw. JSON | nichts Persönliches | lesbar |
+| `usage.json` | deine Einwilligungen zu den drei Teilen der Nutzungszahlen | JSON | deine Antworten, solange du eingewilligt hast die Zufallsnummer der Installation, und Zahlen, die noch auf das Senden warten | lesbar |
+| `diagnostics.log` | technisches Protokoll, um Fehler zu finden (abschaltbar, wird ab 400 kB auf die neuere Hälfte gekürzt) | Text, eine Zeile je Ereignis mit Zeit | Namen von Befehlen und Seiten, Dauer, Fehlermeldungen ohne Pfade, Dateinamen, Adressen, Zitate, Schlüssel und Namen | lesbar |
 | `reviews/<ID>.ortreview` | **ein Review** (mit `-wal` und `-shm`, solange es offen ist) | SQLite-Datenbank, siehe unten | Einträge mit Abstracts, alle Entscheidungen und Notizen, Namen der Mitglieder | **nicht verschlüsselt**; jedes Ereignis signiert |
 | `embeddings.sqlite` | Vektoren für die semantische Relevanzsortierung | SQLite: Modell, Prüfsumme von Titel und Abstract, Vektor | kein Text, aber die Vektoren lassen ungefähr auf den Inhalt schließen | lesbar |
 | `thesauri/<Name>.sqlite` | geladene Standard-Thesauri (MeSH, AGROVOC, GEMET) | SQLite: Begriffe, Bezeichnungen, Definitionen, Ober- und Unterbegriffe | öffentliche Vokabulare; dazu der Name der Datei, falls du sie selbst gewählt hast | lesbar |
