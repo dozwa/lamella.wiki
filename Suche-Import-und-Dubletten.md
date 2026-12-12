@@ -49,9 +49,9 @@ Die Leitung wählt über den Paaren, wie streng die App vorschlägt:
 
 | Einstellung | Vorschlag ab Titelähnlichkeit | sicher ab | Autoren passen ab |
 |---|---|---|---|
-| Vorsichtig | 90 % | 98 % | 85 % |
+| Vorsichtig | 90 % | 97 % | 75 % |
 | Standard (voreingestellt) | 85 % | 95 % | 75 % |
-| Gründlich | 80 % | 95 % | 65 % |
+| Gründlich | 75 % | 95 % | 65 % |
 
 Im **Expertenmodus** stellt die Leitung die Schwellen selbst ein, dazu den größten Abstand der Jahre (voreingestellt 1, weil „online vorab“ und „gedruckt“ oft ein Jahr auseinanderliegen) und welche Felder außer Titel, Jahr, DOI und PMID verglichen werden. Die Regeln gelten für das ganze Team, reisen mit dem Paket und stehen im Methodentext (PRISMA-S Punkt 16). Schon entschiedene Paare bleiben, wie sie sind.
 

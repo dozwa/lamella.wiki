@@ -65,11 +65,11 @@ Die Paare zum Prüfen stehen nach dem, was die Felder für sie sagen: je Feld, d
 
 | Datensatz | nach Titelähnlichkeit | nach Feldern |
 |---|---|---|
-| Diabetes | 0,60–0,86 | 0,98–0,99 |
-| Neuroimaging | 0,29–0,60 | 0,98–0,99 |
-| Cardiac | 0,61–0,86 | 0,995–0,998 |
-| SRSR | 0,45–0,64 | 0,95 |
-| Depression | 0,77–0,95 | 0,95–0,97 |
+| Diabetes | 0,64–0,90 | 0,985–0,990 |
+| Neuroimaging | 0,32–0,73 | 0,977–0,980 |
+| Cardiac | 0,60–0,91 | 0,996–0,998 |
+| SRSR | 0,48–0,69 | 0,946–0,952 |
+| Depression | 0,76–0,96 | 0,955–0,976 |
 
 (Spanne über die drei Einstellungen.) Wer die Liste von oben abarbeitet, entscheidet also zuerst fast nur Dubletten und weiter unten fast nur verschiedene Arbeiten.
 
@@ -77,13 +77,20 @@ Die Paare zum Prüfen stehen nach dem, was die Felder für sie sagen: je Feld, d
 
 Summen über alle fünf Datensätze:
 
-| Einstellung | nur sichere: Sensitivität | mit geprüften: Sensitivität | Paare zum Prüfen | Studien verloren |
-|---|---|---|---|---|
-| Vorsichtig | 0,917 | 0,989 | 3.344 | 15 |
-| Standard | 0,930 | 0,993 | 4.153 | 15 |
-| Gründlich | 0,930 | 0,993 | 5.263 | 15 |
+| Einstellung | Schwellen (Vorschlag / sicher / Autoren) | nur sichere: Sensitivität | mit geprüften: Sensitivität | Paare zum Prüfen | Studien verloren |
+|---|---|---|---|---|---|
+| Vorsichtig | 90 / 97 / 75 % | 0,926 | 0,990 | 3.106 | 15 |
+| Standard | 85 / 95 / 75 % | 0,930 | 0,993 | 4.153 | 15 |
+| Gründlich | 75 / 95 / 65 % | 0,930 | 0,994 | 6.434 | 15 |
 
-„Gründlich“ legt mehr Paare zum Prüfen vor, fand in diesen Datensätzen aber kaum mehr Dubletten. Es lohnt sich vor allem bei Daten mit vielen Tippfehlern oder unvollständigen Feldern.
+### Wie die Einstellungen gewählt wurden
+
+Die Schwellen wurden an diesen Daten abgestimmt: ein Raster über 120 Kombinationen (Vorschlag ab 70 bis 90 %, sicher ab 90 bis 98 %, Autoren ab 50 bis 85 %), gerechnet auf allen fünf Datensätzen.
+
+- **Sicher ab 95 %** ist der Knick: darunter mehr falsche sichere Paare (93 %: 10, 90 %: 16), darüber nur weniger gefundene Dubletten bei gleich vielen Fehlern. Die Schwelle für die Autoren macht hier kaum einen Unterschied.
+- **Vorschläge:** Die Sensitivität mit geprüften Paaren steigt von 0,990 (ab 90 %) nur noch auf 0,994 (ab 70 %), der Aufwand dabei von 3.000 auf 10.000 Paare. Bei 85 % liegt der Knick.
+- **Kreuzvalidierung:** Mit je einem Datensatz außen vor und einer festen Regel für den Knick fiel die Wahl in 4 von 5 Durchgängen auf „sicher ab 95 %“ und in 3 von 5 auf „Vorschlag ab 85 %“.
+- Gegenüber den ersten Werten (vorsichtig 90 / 98 / 85, gründlich 80 / 95 / 65) ist „Vorsichtig“ in jedem einzelnen Datensatz gleich gut oder besser (mehr gefundene Dubletten, weniger Paare zum Prüfen, gleich viele Fehler); „Gründlich“ findet in jedem Datensatz etwas mehr Dubletten für 10 bis 28 % mehr Paare. „Vorsichtig“ lässt bei „sicher“ mit 97 % Abstand für Daten, die anders sind als diese fünf.
 
 ### Nachrechnen
 
