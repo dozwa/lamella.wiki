@@ -30,7 +30,7 @@ Die Einträge laufen durch dieselbe Kette wie in der App: erst der exakte Abglei
 
 Zwei Fälle: Die Leitung bestätigt nur die **sicheren** Paare gesammelt, oder sie entscheidet zusätzlich jedes Paar **zum Prüfen** richtig. Der zweite Fall ist die Obergrenze; die Zahl dieser Paare ist der Aufwand.
 
-Die Autoren stehen in den Datensätzen zusammengeschrieben („Adeli K.Lewis G. F.“) und wurden in die Form eines RIS-Imports gebracht („Adeli, K.; Lewis, G. F.“).
+Die Autoren stehen in den Datensätzen zusammengeschrieben („Adeli K.Lewis G. F.“) und wurden in die Form eines RIS-Imports gebracht („Adeli, K.; Lewis, G. F.“). Danach liefen die Einträge als RIS-Datei, wie eine Datenbank sie ausgibt (ein `AU` je Autor, Seiten als `SP` und `EP`), durch den echten Import der App. Das Ergebnis war Zahl für Zahl dasselbe wie beim direkten Abgleich; der Import brauchte 0,1 s für 1.845 Einträge und 3,1 s für 79.880.
 
 ### Der exakte Abgleich beim Import
 
@@ -76,10 +76,10 @@ Summen über alle fünf Datensätze:
 Im Repository liegt das Beispiel `dedup_benchmark`:
 
 ```bash
-cargo run -p ort-core --release --example dedup_benchmark -- diabetes.json neuroimaging.json …
+cargo run -p ort-core --release --example dedup_benchmark -- [--ris] diabetes.json neuroimaging.json …
 ```
 
-Eingabe ist je Datensatz eine JSON-Liste mit `gold`, `title`, `authors`, `year`, `journal`, `doi`, `abstract`, `volume`, `issue` und `pages`, umgewandelt aus den CSV-Dateien im Ordner `duplicates_labelled` des OSF-Projekts.
+Eingabe ist je Datensatz eine JSON-Liste mit `gold`, `title`, `authors`, `year`, `journal`, `doi`, `abstract`, `volume`, `issue` und `pages`, umgewandelt aus den CSV-Dateien im Ordner `duplicates_labelled` des OSF-Projekts. Mit `--ris` liest die Messung daneben `diabetes.ris` usw. (dieselben Einträge, `ID` = Position in der Liste) über den Import der App.
 
 ## Relevanzsortierung
 
