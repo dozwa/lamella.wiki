@@ -5,7 +5,7 @@
 > - Dubletten: In fünf Datensätzen von ASySD findet Lamella mit „Standard“ 93 % der Dubletten von selbst (exakt oder „sicher“), mit den geprüften Paaren 99,3 %. Verloren gehen 15 von 114.033 Studien.
 > - Relevanzsortierung: Sie rechnet genau wie ASReview (gleiche Reihenfolge in allen 25 Läufen) und spart im Mittel 60 % der Sichtung bis 95 % der Einschlüsse.
 
-Diese Seite sagt, wie gut zwei Verfahren in Lamella arbeiten und wie man es nachrechnet. Die Zahlen gelten für Version 0.5.6 (Dubletten) und für die Sortierverfahren mit den genannten Versionen; eine andere Version kann anders rechnen und nennt das im Methodentext.
+Diese Seite sagt, wie gut zwei Verfahren in Lamella arbeiten und wie man es nachrechnet. Die Zahlen gelten für Version 0.6.0 (Dubletten) und für die Sortierverfahren mit den genannten Versionen; eine andere Version kann anders rechnen und nennt das im Methodentext.
 
 ## Dublettenerkennung
 
@@ -34,9 +34,9 @@ Die Autoren stehen in den Datensätzen zusammengeschrieben („Adeli K.Lewis G. 
 
 ### Der exakte Abgleich beim Import
 
-Die Messung hat einen Fehler aufgedeckt: Eine gleiche DOI galt bisher allein als exakte Dublette. Kongressbände vergeben aber oft eine DOI für alle Abstracts eines Supplements, und aktualisierte Cochrane-Reviews behalten ihre DOI. Ab Version 0.5.6 legt der Import nur zusammen, wenn nichts widerspricht (anderer Titel, Jahre mehr als eines auseinander, andere erste Seite).
+Die Messung hat einen Fehler aufgedeckt: Eine gleiche DOI galt bisher allein als exakte Dublette. Kongressbände vergeben aber oft eine DOI für alle Abstracts eines Supplements, und aktualisierte Cochrane-Reviews behalten ihre DOI. Ab Version 0.6.0 legt der Import nur zusammen, wenn nichts widerspricht (anderer Titel, Jahre mehr als eines auseinander, andere erste Seite).
 
-| Datensatz | vorher verloren | ab 0.5.6 verloren | Sensitivität des Imports |
+| Datensatz | vorher verloren | ab 0.6.0 verloren | Sensitivität des Imports |
 |---|---|---|---|
 | Diabetes | 22 | 0 | 0,898 |
 | Neuroimaging | 9 | 2 | 0,897 |

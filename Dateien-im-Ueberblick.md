@@ -2,7 +2,7 @@
 
 > **Kurz gesagt**
 > - Lamella speichert alles in einem Ordner auf deinem Computer. Jedes Review ist eine eigene Datei. Diese Dateien sind **nicht verschlüsselt**; geschützt sind sie nur durch deinen Mac (Anmeldung, FileVault).
-> - Verschlüsselt sind dein privater Schlüssel (im Schlüsselbund des Macs bzw. in der Anmeldeinformationsverwaltung von Windows), deine Sicherung (`.ortkey`) und alles, was ihr austauscht (`.ortpkg`, `.ortvotes`, Dateien im gemeinsamen Ordner).
+> - Verschlüsselt sind dein privater Schlüssel (im Schlüsselbund des Macs, in der Anmeldeinformationsverwaltung von Windows bzw. im Schlüsselbund des Systems unter Linux), deine Sicherung (`.ortkey`) und alles, was ihr austauscht (`.ortpkg`, `.ortvotes`, Dateien im gemeinsamen Ordner).
 > - Signiert ist jede Entscheidung im Log. Die Signatur zeigt, wer etwas entschieden hat und dass niemand es nachträglich geändert hat. Sie verbirgt nichts.
 > - Lamella führt ein technisches Protokoll ohne Inhalte, Namen und Pfade (`diagnostics.log`, abschaltbar). Nutzungszahlen sendet es nur mit deiner Einwilligung, für jeden der drei Teile gesondert (siehe [[Datenschutz|Datenschutz]]).
 
@@ -10,12 +10,12 @@ Diese Seite listet jede Art von Datei, die Lamella anlegt oder liest: wozu sie d
 
 ## Der Datenordner
 
-Auf dem Mac: `~/Library/Application Support/org.openreviewtool.desktop/`. Unter Windows: `%APPDATA%\org.openreviewtool.desktop\`. Die Entwicklungsfassung „Lamella Dev“ hat einen eigenen Ordner (`…desktop.dev`) und einen eigenen Eintrag im Schlüsselbund bzw. in der Anmeldeinformationsverwaltung.
+Auf dem Mac: `~/Library/Application Support/org.openreviewtool.desktop/`. Unter Windows: `%APPDATA%\org.openreviewtool.desktop\`. Unter Linux: `~/.local/share/org.openreviewtool.desktop/`. Die Entwicklungsfassung „Lamella Dev“ hat einen eigenen Ordner (`…desktop.dev`) und einen eigenen Eintrag im Schlüsselbund bzw. in der Anmeldeinformationsverwaltung.
 
 | Datei | Wozu | Aufbau | Was darin steht | Schutz |
 |---|---|---|---|---|
 | `identity.json` | deine Identität | JSON: ID, Name, öffentlicher Schlüssel | dein Name, deine ID (eine zufällige Kennung) | lesbar |
-| privater Schlüssel | signiert deine Entscheidungen | Ed25519-Schlüssel | dein geheimer Schlüssel | im **Schlüsselbund** des Macs bzw. in der **Anmeldeinformationsverwaltung** von Windows (Dienst `open-review-tool`, bei Lamella Dev `open-review-tool-dev`), nie als Datei |
+| privater Schlüssel | signiert deine Entscheidungen | Ed25519-Schlüssel | dein geheimer Schlüssel | im **Schlüsselbund** des Macs, in der **Anmeldeinformationsverwaltung** von Windows bzw. im **Secret Service** unter Linux (Dienst `open-review-tool`, bei Lamella Dev `open-review-tool-dev`), nie als Datei |
 | Schlüssel der KI | Zugang zu deinem KI-Dienst | Text | der API-Schlüssel | im **Schlüsselbund** bzw. in der **Anmeldeinformationsverwaltung** (Konto `ai-api-key`), nie in den Einstellungen |
 | `settings.json` | Einstellungen der App | JSON | Sprache, Darstellung, Tastenkürzel, Adresse, Modell und Prompts der KI, Ordner für Exporte und Pakete, Adresse des Zeitstempeldienstes | lesbar |
 | `key-access`, `support.json`, `update.json`, `terms.json` | Merkzettel der App: ob der Hinweis zum Schlüsselbund kam, wann die Frage nach Unterstützung kommt, welche Version schon angekündigt wurde, welcher Fassung der Bedingungen du wann zugestimmt hast | Text bzw. JSON | nichts Persönliches | lesbar |
@@ -26,7 +26,7 @@ Auf dem Mac: `~/Library/Application Support/org.openreviewtool.desktop/`. Unter 
 | `thesauri/<Name>.sqlite` | geladene Standard-Thesauri (MeSH, AGROVOC, GEMET) | SQLite: Begriffe, Bezeichnungen, Definitionen, Ober- und Unterbegriffe | öffentliche Vokabulare; dazu der Name der Datei, falls du sie selbst gewählt hast | lesbar |
 | `beispiele/` | PDFs der Beispiel-Reviews | PDF | nur Erfundenes | lesbar |
 
-Außerdem legt die Oberfläche Daten im Speicher des Systems ab (Mac: `~/Library/WebKit/org.openreviewtool.desktop/`, Windows: `%LOCALAPPDATA%\org.openreviewtool.desktop\`): nur die erkannte Tastaturbelegung.
+Außerdem legt die Oberfläche Daten im Speicher des Systems ab (Mac: `~/Library/WebKit/org.openreviewtool.desktop/`, Windows: `%LOCALAPPDATA%\org.openreviewtool.desktop\`, Linux: im Speicher von WebKitGTK unter dem Namen der App): nur die erkannte Tastaturbelegung.
 
 **Gelöschte Reviews** kommen in den Papierkorb, lesbar wie zuvor, bis du ihn leerst.
 

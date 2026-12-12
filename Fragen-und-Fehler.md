@@ -36,7 +36,7 @@ Nicht gleichzeitig unter derselben Identität. Für einen Umzug: Identität sich
 Nein. Du kannst sie durch eine neue ersetzen, solange die Stufe offen ist. Die frühere bleibt im Log.
 
 **Gibt es Lamella für Windows oder Linux?**
-Für Windows ab Version 0.5.2 (64 Bit, Installer auf der Releases-Seite), für Linux nicht. Das Prüfwerkzeug gibt es für alle drei Systeme. Im Team kann jede Person ihr eigenes System benutzen; die Austauschdateien sind dieselben.
+Für Windows ab Version 0.5.2 (64 Bit, Installer auf der Releases-Seite), für Linux ab Version 0.6.0 (x64, als AppImage und als Paket für Debian und Ubuntu). Das Prüfwerkzeug gibt es für alle drei Systeme. Im Team kann jede Person ihr eigenes System benutzen; die Austauschdateien sind dieselben.
 
 **Rechnet Lamella eine Meta-Analyse?**
 Nein. Die extrahierten Werte gibst du als CSV aus und rechnest in R oder einem anderen Programm weiter.

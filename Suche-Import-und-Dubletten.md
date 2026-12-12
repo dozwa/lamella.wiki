@@ -25,13 +25,13 @@ Im Bereich **Import**:
 2. Herkunft wählen (Datenbank, Register, Zitationssuche, andere Quelle).
 3. Datei wählen: **RIS**, **BibTeX** oder **PubMed (nbib)**.
 
-Einträge mit gleicher DOI oder gleichem Titel und Jahr erkennt der Import als Dublette und screent sie nicht. Ab Version 0.5.6 gilt das nur, wenn nichts widerspricht: Ein anderer Titel bei gleicher DOI (Kongressbände geben oft allen Abstracts eines Supplements dieselbe DOI), Jahre mehr als eines auseinander oder eine andere erste Seite machen daraus ein Paar zum Prüfen.
+Einträge mit gleicher DOI oder gleichem Titel und Jahr erkennt der Import als Dublette und screent sie nicht. Ab Version 0.6.0 gilt das nur, wenn nichts widerspricht: Ein anderer Titel bei gleicher DOI (Kongressbände geben oft allen Abstracts eines Supplements dieselbe DOI), Jahre mehr als eines auseinander oder eine andere erste Seite machen daraus ein Paar zum Prüfen.
 
 ## Mögliche Dubletten
 
 Was nur ähnlich ist, erscheint darunter als Paar. Du entscheidest je Paar: Dublette (und welcher Eintrag bleibt) oder verschieden. In der JBI-Vorlage öffnet sich der Pilot erst, wenn kein Paar mehr offen ist.
 
-Ab Version 0.5.6 vergleicht Lamella nach dem Vorbild von ASySD (Hair et al. 2023) mehrere Felder: Titel (Jaro-Winkler), Autoren, Jahr, DOI, PMID, Zeitschrift, Band, Heft, erste Seite und Abstract. Jedes Paar trägt eine Stufe:
+Ab Version 0.6.0 vergleicht Lamella nach dem Vorbild von ASySD (Hair et al. 2023) mehrere Felder: Titel (Jaro-Winkler), Autoren, Jahr, DOI, PMID, Zeitschrift, Band, Heft, erste Seite und Abstract. Jedes Paar trägt eine Stufe:
 
 - **sicher:** Titel und Autoren passen, ein weiteres Feld bestätigt (gleiche DOI oder PMID, zwei von Band, Heft und Seite, Abstract oder Zeitschrift), und nichts spricht dagegen.
 - **prüfen:** ähnlich, aber nicht bestätigt, oder ein Feld spricht dagegen: verschiedene DOI, PMID, Band oder erste Seite, ein Erratum oder Kommentar auf nur einer Seite, verschiedene Jahre eines Cochrane-Reviews (meist Versionen).
