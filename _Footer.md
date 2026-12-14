@@ -1,1 +1,1 @@
-Lamella ist freie Software unter der MIT-Lizenz. [Repository](https://github.com/dozwa/lamella), [Fehler melden](https://github.com/dozwa/lamella/issues), [Datenschutzerklärung](https://github.com/dozwa/lamella/blob/main/docs/DATENSCHUTZ.md)
+Lamella ist freie Software unter der MIT-Lizenz. [Webseite](https://lamella.dorianzwanzig.de/), [Repository](https://github.com/dozwa/lamella), [Fehler melden](https://github.com/dozwa/lamella/issues), [Datenschutzerklärung](https://github.com/dozwa/lamella/blob/main/docs/DATENSCHUTZ.md)
