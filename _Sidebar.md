@@ -24,3 +24,35 @@
 - [[Datenschutz|Datenschutz]]
 - [[Dateien im Überblick|Dateien-im-Ueberblick]]
 - [[Fragen und Fehler|Fragen-und-Fehler]]
+
+<details>
+<summary><b>English</b></summary>
+
+**[[User guide|User-guide]]**
+
+**Getting started**
+- [[First steps|First-steps]]
+- [[Installing and first start|Installing-and-first-start]]
+- [[Setting up a review|Setting-up-a-review]]
+- [[Search, import and duplicates|Search-import-and-duplicates]]
+
+**Working**
+- [[Screening|Screening-records]]
+- [[Full texts|Full-texts]]
+- [[Extraction and appraisal|Extraction-and-appraisal]]
+- [[Working in a team|Working-in-a-team]]
+- [[Setting up and using AI|Setting-up-and-using-AI]]
+
+**Finishing**
+- [[Report, registration and reproduction package|Report-registration-and-reproduction-package]]
+- [[Audit trail|Audit-trail]]
+
+**Reference**
+- [[Glossary|Glossary]]
+- [[Understanding the measures|Understanding-the-measures]]
+- [[Measurements|Measurements]]
+- [[Privacy|Privacy]]
+- [[Files at a glance|Files-at-a-glance]]
+- [[Questions and problems|Questions-and-problems]]
+
+</details>

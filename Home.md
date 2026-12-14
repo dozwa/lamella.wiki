@@ -1,6 +1,6 @@
 <p align="center"><img src="images/lamella-logo.jpg" alt="Lamella" width="420"></p>
 
-Lamella ist eine App für Mac, Windows und Linux für das Screening und die Extraktion in Scoping Reviews und Systematic Reviews. Dieses Handbuch beschreibt die Bedienung. Es gilt für Version 0.6.
+Lamella ist eine App für Mac, Windows und Linux für das Screening und die Extraktion in Scoping Reviews und Systematic Reviews. Dieses Handbuch beschreibt die Bedienung. Es gilt für Version 0.6. **In English:** [[User guide|User-guide]].
 
 > **Alpha:** Lamella ist eine frühe Fassung und noch an wenigen Reviews erprobt; die App nennt den Stand unten in der Seitenleiste. Fehler bitte über „Fehler melden“ in der App mitteilen.
 
