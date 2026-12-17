@@ -29,7 +29,7 @@ You have to save a return file and send it, or sync in the shared folder. The ow
 Your votes or form values reached the owner only after the owner had closed the stage. You learn this with the next package in the “Exchange” area.
 
 **Events were rejected on import.**
-The report after the import names the reason for each event. Frequent ones: the stage was already closed, or an earlier event of the same person is missing. In the second case a new, complete return file helps.
+The report after the import names the reason for each event. Frequent ones: the stage was already closed, or an earlier event of the same person is missing. In the second case a new, complete return file helps. If a timestamp lies more than 24 hours in the future, a clock is wrong; the file can be imported again later.
 
 **Can I work on two computers?**
 Not at the same time under the same identity. For a move: back up the identity, restore it on the new computer, copy the data folder, stop using the old one. This also works from a Mac to a Windows computer and back.

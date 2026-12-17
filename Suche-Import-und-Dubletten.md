@@ -23,7 +23,7 @@ Im Bereich **Import**:
 
 1. Suche und Version wählen, zu der die Datei gehört. Eine gerade angelegte Suche ist schon vorgewählt.
 2. Herkunft wählen (Datenbank, Register, Zitationssuche, andere Quelle).
-3. Datei wählen: **RIS**, **BibTeX** oder **PubMed (nbib)**, ab Version 0.6.1 auch **EndNote XML** (in EndNote: Datei → Exportieren, Dateityp XML).
+3. Datei wählen: **RIS**, **BibTeX** oder **PubMed (nbib)**, ab Version 0.6.1 auch **EndNote XML** (in EndNote: Datei → Exportieren, Dateityp XML). Dateien in UTF-16 oder Windows-1252, wie ältere EndNote- und Citavi-Exporte, werden mit richtigen Umlauten gelesen.
 
 Ab Version 0.6.1 gibt es zwei weitere Wege:
 
@@ -60,7 +60,9 @@ Die Leitung wählt über den Paaren, wie streng die App vorschlägt:
 | Standard (voreingestellt) | 85 % | 95 % | 75 % |
 | Gründlich | 75 % | 95 % | 65 % |
 
-Im **Expertenmodus** stellt die Leitung die Schwellen selbst ein, dazu den größten Abstand der Jahre (voreingestellt 1, weil „online vorab“ und „gedruckt“ oft ein Jahr auseinanderliegen) und welche Felder außer Titel, Jahr, DOI und PMID verglichen werden. Die Regeln gelten für das ganze Team, reisen mit dem Paket und stehen im Methodentext (PRISMA-S Punkt 16). Schon entschiedene Paare bleiben, wie sie sind.
+Im **Expertenmodus** stellt die Leitung die Schwellen selbst ein, dazu den größten Abstand der Jahre (voreingestellt 1, weil „online vorab“ und „gedruckt“ oft ein Jahr auseinanderliegen) und welche Felder außer Titel, Jahr, DOI und PMID verglichen werden. Die Regeln gelten für das ganze Team, reisen mit dem Paket und stehen im Methodentext (PRISMA-S Punkt 16). Schon entschiedene Paare bleiben, wie sie sind. Die Grenzen einer Schwelle gelten, sobald du das Feld verlässt.
+
+**Dubletten nach dem Screening:** Ist einer der beiden Einträge schon einer Stufe zugeteilt, schlägt die App vor, diesen zu behalten. Behält die Leitung trotzdem den anderen, gilt die Entscheidung zum entfernten Eintrag für den behaltenen: Ein Einschluss geht in die nächste Stufe, zum Volltext und in den Bericht mit.
 
 Wie gut das trifft, steht unter [[Messungen|Messungen]]: Mit „Standard“ fand die App in fünf Testdatensätzen 93 % der Dubletten als exakt oder sicher, mit den geprüften Paaren 99,3 %; verloren gingen 15 von 114.033 Studien.
 

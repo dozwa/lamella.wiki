@@ -14,7 +14,7 @@ Unter **Einstellungen → KI-Unterstützung**:
 | Feld | Bedeutung |
 |---|---|
 | KI-Vorschläge | schaltet die Knöpfe auf der Screening-Seite und im Formular ein |
-| Adresse | die Adresse einer OpenAI-kompatiblen Schnittstelle, etwa `http://localhost:11434/v1` für Ollama |
+| Adresse | die Adresse einer OpenAI-kompatiblen Schnittstelle, etwa `http://localhost:11434/v1` für Ollama. Geht sie mit `http://` an einen Rechner außerhalb des eigenen Netzes, warnt die App: Schlüssel und Texte gingen dann unverschlüsselt durchs Internet. |
 | Modell | der Name, wie ihn der Dienst erwartet |
 | API-Schlüssel | liegt im Schlüsselbund des Macs bzw. in der Anmeldeinformationsverwaltung von Windows, nicht in den Einstellungen. Ein lokales Modell braucht meist keinen. |
 | Verbindung testen | schickt eine kurze Probe |

@@ -25,7 +25,7 @@ In the **Import** area:
 
 1. Choose the search and version the file belongs to. A search you have just created is already preselected.
 2. Choose the origin (database, register, citation search, other source).
-3. Choose the file: **RIS**, **BibTeX** or **PubMed (nbib)**, from version 0.6.1 also **EndNote XML** (in EndNote: File → Export, file type XML).
+3. Choose the file: **RIS**, **BibTeX** or **PubMed (nbib)**, from version 0.6.1 also **EndNote XML** (in EndNote: File → Export, file type XML). Files in UTF-16 or Windows-1252, such as older EndNote and Citavi exports, are read with correct accented letters.
 
 From version 0.6.1 there are two further ways:
 
@@ -62,7 +62,9 @@ Above the pairs, the owner chooses how strictly the app suggests:
 | Standard (default) | 85% | 95% | 75% |
 | Thorough | 75% | 95% | 65% |
 
-In **expert mode** the owner sets the thresholds themselves, plus the largest number of years apart (default 1, because “online-first” and “print” are often a year apart) and which fields are compared besides title, year, DOI and PMID. The rules apply to the whole team, travel with the package and are stated in the methods text (PRISMA-S item 16). Pairs already decided stay as they are.
+In **expert mode** the owner sets the thresholds themselves, plus the largest number of years apart (default 1, because “online-first” and “print” are often a year apart) and which fields are compared besides title, year, DOI and PMID. The rules apply to the whole team, travel with the package and are stated in the methods text (PRISMA-S item 16). Pairs already decided stay as they are. The limits of a threshold apply once you leave the field.
+
+**Duplicates after screening:** If one of the two records is already assigned to a stage, the app suggests keeping it. If the owner keeps the other one anyway, the decision on the removed record counts for the kept one: an inclusion goes on to the next stage, the full texts and the report.
 
 How well this works is described under [[Measurements|Measurements]]: with “Standard” the app found 93% of the duplicates in five test data sets as exact or safe, 99.3% with the checked pairs; 15 of 114,033 studies were lost.
 

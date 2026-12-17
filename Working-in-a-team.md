@@ -63,11 +63,13 @@ Instead of sending files by hand, every member links the same folder of a sync s
 
 ## Blinding
 
-As long as a stage is blinded, a package contains only the own votes of the person who receives it. The Owner sees all votes that have reached them. Only **“Unblind”** makes them visible to everyone; after that, conflicts can be resolved.
+As long as a stage is blinded, a package contains only the own votes of the person who receives it. The Owner sees how many votes each person has cast, but not who voted how on which record. Only **“Unblind”** makes the votes visible; after that, conflicts can be resolved. No follow-up stage can be opened from a blinded stage, because its records would reveal the inclusions.
 
 ## When something is rejected
 
 On import the app checks every decision: signature, unbroken chain, rights of the person, rules of the stage. Whatever does not fit is rejected individually and named with the reason, for instance a vote in a stage that is already closed. A file with a wrong signature or from an unknown person is rejected as a whole.
+
+Also rejected are a role assignment by someone who was not Owner or Admin at that point, and an event whose timestamp lies more than 24 hours in the future or before the previous event of the same person, for instance because a clock is wrong. Such an event is not stored; the file can be imported again later. Versions older than 0.6.3 do not check this yet, so everyone in the team should update.
 
 If your vote or a form value reaches the Owner only after they have closed the stage, you learn of it with the next package: “In “…”, your work on … arrived only after the stage was closed and does not count.” Such notes and rejections stay in the **Exchange** area until someone chooses **“Seen”**, and after that they do not reappear at every sync.
 

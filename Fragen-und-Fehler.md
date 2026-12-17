@@ -27,7 +27,7 @@ Du musst eine Rückmeldung speichern und schicken, oder im gemeinsamen Ordner ab
 Deine Stimmen oder Formularwerte kamen bei der Leitung erst an, nachdem sie die Stufe geschlossen hatte. Das erfährst du mit dem nächsten Paket im Bereich „Austausch“.
 
 **Beim Einlesen wurden Ereignisse abgelehnt.**
-Der Bericht nach dem Einlesen nennt je Ereignis den Grund. Häufig: Die Stufe war schon geschlossen, oder ein früheres Ereignis derselben Person fehlt. Im zweiten Fall hilft eine neue, vollständige Rückmeldung.
+Der Bericht nach dem Einlesen nennt je Ereignis den Grund. Häufig: Die Stufe war schon geschlossen, oder ein früheres Ereignis derselben Person fehlt. Im zweiten Fall hilft eine neue, vollständige Rückmeldung. Liegt ein Zeitstempel mehr als 24 Stunden in der Zukunft, geht eine Uhr falsch; die Datei lässt sich später erneut einlesen.
 
 **Kann ich auf zwei Rechnern arbeiten?**
 Nicht gleichzeitig unter derselben Identität. Für einen Umzug: Identität sichern, auf dem neuen Rechner wiederherstellen, den Datenordner kopieren, den alten nicht weiter benutzen. Das geht auch von einem Mac auf einen Windows-Rechner und zurück.

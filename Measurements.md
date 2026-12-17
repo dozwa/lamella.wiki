@@ -61,6 +61,8 @@ All five together: sensitivity 0.930 with the safe pairs alone, 0.993 with the c
 
 Of the 8 wrong “safe” pairs, 7 are pairs with the same title, the same authors, the same journal, the same volume and the same page, which by inspection are the same article and are separate in the gold standard; one is two versions of a Cochrane review from the same year, of which only one carries a DOI. Lamella never classes versions of a Cochrane review from different years as safe; before, these were 4 further wrong pairs.
 
+**Measured again with version 0.6.3** (method version 2: a stricter exact match at import, initials such as “Müller AB” read correctly), old and new state on the same input. Because the CSV files were converted anew for this, the absolute figures are not the same as in the tables here; only old against new is compared. With “Standard”, 5 instead of 9 studies are lost, 2 instead of 7 at import. Sensitivity changes by at most 0.004 per data set; 1% more pairs go to checking. In Depression there is one more wrong safe pair (2 instead of 1).
+
 ### Order of the pairs to check
 
 The pairs to check are ordered by what the fields say for them: one point more for each field that matches, two points fewer for each field that speaks against it; ties by title similarity. Measured as AUC, that is, how likely a real duplicate stands before a non-pair:

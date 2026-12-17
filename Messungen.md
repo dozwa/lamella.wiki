@@ -59,6 +59,8 @@ Alle fünf zusammen: Sensitivität 0,930 mit den sicheren Paaren allein, 0,993 m
 
 Von den 8 falschen „sicheren“ Paaren sind 7 Paare mit gleichem Titel, gleichen Autoren, gleicher Zeitschrift, gleichem Band und gleicher Seite, die nach Augenschein derselbe Artikel und im Goldstandard getrennt sind; eines sind zwei Versionen eines Cochrane-Reviews aus demselben Jahr, von denen nur eine eine DOI trägt. Versionen eines Cochrane-Reviews aus verschiedenen Jahren stuft Lamella nie als sicher ein; vorher waren das 4 weitere falsche Paare.
 
+**Nachgemessen mit Version 0.6.3** (Verfahren Version 2: strengerer exakter Abgleich beim Import, Initialen wie „Müller AB“ richtig gelesen), alter und neuer Stand auf derselben Eingabe. Weil die CSV-Dateien dafür neu umgewandelt wurden, sind die absoluten Zahlen nicht dieselben wie in den Tabellen hier; verglichen wird nur alt gegen neu. Mit „Standard“ gehen 5 statt 9 Studien verloren, beim Import 2 statt 7. Die Sensitivität ändert sich je Datensatz um höchstens 0,004; zum Prüfen kommen 1 % mehr Paare. In Depression ist ein falsches sicheres Paar mehr (2 statt 1).
+
 ### Reihenfolge der Paare zum Prüfen
 
 Die Paare zum Prüfen stehen nach dem, was die Felder für sie sagen: je Feld, das passt, ein Punkt mehr, je Feld, das dagegen spricht, zwei Punkte weniger; bei Gleichstand nach Titelähnlichkeit. Gemessen als AUC, also wie wahrscheinlich eine echte Dublette vor einem Nicht-Paar steht:

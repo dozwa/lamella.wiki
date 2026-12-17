@@ -16,7 +16,7 @@ Under **Settings → AI support**:
 | Field | Meaning |
 |---|---|
 | AI suggestions | switches on the buttons on the screening page and in the form |
-| Address | the address of an OpenAI-compatible interface, for instance `http://localhost:11434/v1` for Ollama |
+| Address | the address of an OpenAI-compatible interface, for instance `http://localhost:11434/v1` for Ollama. If it uses `http://` to a computer outside your own network, the app warns: the key and texts would then cross the internet unencrypted. |
 | Model | the name as the service expects it |
 | API key | is kept in the keychain of the Mac or in the Credential Manager of Windows, not in the settings. A local model usually needs none. |
 | Test connection | sends a short probe |

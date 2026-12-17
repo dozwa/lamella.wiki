@@ -61,11 +61,13 @@ Statt Dateien von Hand zu verschicken, verknüpft jedes Mitglied im Bereich **Au
 
 ## Verblindung
 
-Solange eine Stufe verblindet ist, enthält ein Paket nur die eigenen Stimmen der Person, die es bekommt. Die Leitung sieht alle Stimmen, die bei ihr eingegangen sind. Erst **„Entblinden“** macht sie für alle sichtbar; danach lassen sich Konflikte klären.
+Solange eine Stufe verblindet ist, enthält ein Paket nur die eigenen Stimmen der Person, die es bekommt. Die Leitung sieht, wie viele Stimmen jede Person abgegeben hat, aber nicht, wer zu welchem Eintrag wie gestimmt hat. Erst **„Entblinden“** macht die Stimmen sichtbar; danach lassen sich Konflikte klären. Aus einer verblindeten Stufe lässt sich keine Folgestufe öffnen, weil deren Einträge die Einschlüsse verrieten.
 
 ## Wenn etwas abgelehnt wird
 
 Beim Einlesen prüft die App jede Entscheidung: Signatur, lückenlose Kette, Rechte der Person, Regeln der Stufe. Was nicht passt, wird einzeln abgelehnt und mit Grund genannt, etwa eine Stimme in einer schon geschlossenen Stufe. Eine Datei mit falscher Signatur oder von einer unbekannten Person wird ganz abgelehnt.
+
+Abgelehnt wird auch eine Rollenvergabe von jemandem, der zu diesem Zeitpunkt nicht Leitung oder Admin war, und ein Ereignis, dessen Zeitstempel mehr als 24 Stunden in der Zukunft oder vor dem vorigen Ereignis derselben Person liegt, etwa weil eine Uhr falsch geht. Ein solches Ereignis wird nicht gespeichert; die Datei lässt sich später erneut einlesen. Ältere Versionen als 0.6.3 prüfen das noch nicht, deshalb sollten alle im Team aktualisieren.
 
 Kommt deine Stimme oder ein Formularwert erst bei der Leitung an, nachdem sie die Stufe geschlossen hat, erfährst du es mit dem nächsten Paket: „In „…“ kam deine Arbeit an … erst nach dem Schließen der Stufe an und zählt nicht.“ Solche Hinweise und Abweisungen bleiben im Bereich **Austausch** stehen, bis jemand **„Gesehen“** wählt, und erscheinen danach nicht bei jedem Abgleich neu.
 
