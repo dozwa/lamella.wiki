@@ -8,7 +8,7 @@ Lamella ist eine App für Mac, Windows und Linux für das Screening und die Extr
 > - **Kein Server, kein Konto.** Jede Person hat die App und eine eigene Kopie des Reviews. Entscheidungen reisen als Dateien oder über einen gemeinsamen Ordner.
 > - **Jede Entscheidung ist signiert** und lässt sich nachträglich nicht ändern, nur durch eine neue ersetzen.
 > - **Der Ablauf kommt aus einer Vorlage** (JBI Scoping Review, Systematic Review, Rapid Review und weitere). Er besteht aus Schritten, den Stationen; eine Station öffnet sich erst, wenn die vorige ihre Prüfung besteht.
-> - **Neu hier?** Erst [[Installieren und erster Start|Installieren-und-erster-Start]], dann der Rundgang [[Erste Schritte|Erste-Schritte]] an den Beispiel-Reviews. Unbekannte Wörter erklärt das [[Glossar|Glossar]].
+> - **Neu hier?** Erst [[Installieren und erster Start|Installieren-und-erster-Start]], dann das Lernmodul [[Schnelles Review allein|Lernmodul-Schnelles-Review]] (ab Version 0.7.0), in dem du ein kleines Review selbst durchführst, oder der Rundgang [[Erste Schritte|Erste-Schritte]] an fertigen Beispielen. Unbekannte Wörter erklärt das [[Glossar|Glossar]].
 
 ![Die Übersicht mit den eigenen Reviews](images/uebersicht.png)
 
@@ -18,6 +18,8 @@ Lamella ist eine App für Mac, Windows und Linux für das Screening und die Extr
 |---|---|
 | die App installieren und meine Identität anlegen | [[Installieren und erster Start|Installieren-und-erster-Start]] |
 | Lamella an einem Beispiel kennenlernen | [[Erste Schritte|Erste-Schritte]] |
+| ein kleines Review selbst durchspielen (20 Minuten, ab Version 0.7.0) | [[Lernmodul: Schnelles Review allein|Lernmodul-Schnelles-Review]] |
+| die Zusammenarbeit zu zweit üben, auch allein (ab Version 0.7.0) | [[Lernmodul: Scoping Review zu zweit|Lernmodul-Scoping-Review-zu-zweit]] |
 | ein Review anlegen und einrichten | [[Ein Review einrichten|Ein-Review-einrichten]] |
 | die Suche festhalten, Treffer einlesen, Dubletten klären | [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]] |
 | Titel und Abstracts oder Volltexte screenen | [[Screening|Screening]] |

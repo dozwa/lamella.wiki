@@ -25,6 +25,8 @@ Auf dem Mac: `~/Library/Application Support/org.openreviewtool.desktop/`. Unter 
 | `embeddings.sqlite` | Vektoren für die semantische Relevanzsortierung | SQLite: Modell, Prüfsumme von Titel und Abstract, Vektor | kein Text, aber die Vektoren lassen ungefähr auf den Inhalt schließen | lesbar |
 | `thesauri/<Name>.sqlite` | geladene Standard-Thesauri (MeSH, AGROVOC, GEMET) | SQLite: Begriffe, Bezeichnungen, Definitionen, Ober- und Unterbegriffe | öffentliche Vokabulare; dazu der Name der Datei, falls du sie selbst gewählt hast | lesbar |
 | `beispiele/` | PDFs der Beispiel-Reviews | PDF | nur Erfundenes | lesbar |
+| `uebungen/<ID>/` | Übungsdateien eines Lernmoduls: Trefferdateien, Suchstring, PDFs, beim Modul zu zweit die Identitätsdatei und die Rückmeldungen des Übungspartners | RIS, Text, PDF, `.ortid`, `.ortvotes` | nur Erfundenes | lesbar; die Rückmeldungen wie jede `.ortvotes` nur für dich |
+| `uebungen/.partner-<ID>/` | der Übungspartner des Lernmoduls zu zweit: sein Schlüssel und seine Kopie des Übungsreviews | JSON, SQLite | ein erfundener Name, sein **privater Schlüssel unverschlüsselt**, die erfundenen Einträge | lesbar; der Schlüssel gilt nur für dieses Übungsreview und wird mit ihm gelöscht |
 | `erhalten/<ID>/`, `bibliothek/<ID>/` (ab 0.6.1) | Volltexte, die die Leitung als Datei geschickt hat; ein entpacktes Citavi-Archiv | PDF; Citavi-Projekt mit Anhängen | was in den PDFs und im Projekt steht | lesbar |
 
 Außerdem legt die Oberfläche Daten im Speicher des Systems ab (Mac: `~/Library/WebKit/org.openreviewtool.desktop/`, Windows: `%LOCALAPPDATA%\org.openreviewtool.desktop\`, Linux: im Speicher von WebKitGTK unter dem Namen der App): nur die erkannte Tastaturbelegung.
@@ -42,7 +44,7 @@ Eine `.ortreview` ist eine SQLite-Datenbank. Jedes Programm, das SQLite lesen ka
 | `record` | Die Einträge: Titel, **Abstract**, Autorinnen und Autoren, Jahr, Zeitschrift, DOI, PMID, Schlagwörter und alle Felder der Importdatei | in Paketen; im Reproduktionspaket ohne Abstract und ohne die übrigen Felder |
 | `import_batch` | Welche Datei wann von wem importiert wurde, mit Prüfsumme | ja |
 | `stage_assignment` | Welche Einträge in welcher Stufe sind | ja |
-| `meta` | **Nur auf diesem Computer:** Einstellungen des Reviews (Farbe, Prompts, Archiv), Ordner der Volltexte und der gemeinsame Ordner (als Pfad), Gedächtnis des Abgleichs über den gemeinsamen Ordner, Dauer von KI-Anfragen | nie |
+| `meta` | **Nur auf diesem Computer:** Einstellungen des Reviews (Farbe, Prompts, Archiv), Ordner der Volltexte und der gemeinsame Ordner (als Pfad), Gedächtnis des Abgleichs über den gemeinsamen Ordner, Dauer von KI-Anfragen, bei einem Übungsreview das Lernmodul und sein Stand | nie |
 
 Die Ereignisse sind so verkettet: Der Hash ist SHA-256 über das Ereignis in einer festen JSON-Form (RFC 8785), die Signatur Ed25519 über diesen Hash. Jede Person hat je Review eigene Ketten, eine für Leitung und Klärung und eine je Stufe für ihre Stimmen.
 

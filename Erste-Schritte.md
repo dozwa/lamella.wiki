@@ -7,6 +7,8 @@
 
 Ein Wort ist dir unklar? Unter [[Glossar|Glossar]] steht jeder Begriff der App in einem Satz.
 
+**Lieber selbst machen als ansehen?** Die beiden Lernmodule der App führen dich Schritt für Schritt durch ein eigenes kleines Review: [[Schnelles Review allein|Lernmodul-Schnelles-Review]] (20 Minuten) und [[Scoping Review zu zweit|Lernmodul-Scoping-Review-zu-zweit]] (35 Minuten, auch allein mit einem Übungspartner). Du findest sie ab Version 0.7.0 auf der Startseite unter „Lernen“.
+
 ## Bevor es losgeht
 
 Du brauchst die App und eine Identität, also deinen Namen und einen Schlüssel. Beides dauert eine Minute: [[Installieren und erster Start|Installieren-und-erster-Start]].

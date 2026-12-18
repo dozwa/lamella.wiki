@@ -27,6 +27,8 @@ On the Mac: `~/Library/Application Support/org.openreviewtool.desktop/`. Under W
 | `embeddings.sqlite` | vectors for the semantic relevance ranking | SQLite: model, checksum of title and abstract, vector | no text, but the vectors allow rough conclusions about the content | readable |
 | `thesauri/<Name>.sqlite` | loaded standard thesauri (MeSH, AGROVOC, GEMET) | SQLite: terms, labels, definitions, broader and narrower terms | public vocabularies; plus the name of the file if you chose it yourself | readable |
 | `beispiele/` | PDFs of the example reviews | PDF | only invented material | readable |
+| `uebungen/<ID>/` | practice files of a tutorial: files of hits, search string, PDFs, and for the tutorial for two the practice partner's identity file and return files | RIS, text, PDF, `.ortid`, `.ortvotes` | only invented material | readable; the return files, like any `.ortvotes`, only for you |
+| `uebungen/.partner-<ID>/` | the practice partner of the tutorial for two: their key and their copy of the practice review | JSON, SQLite | an invented name, their **private key unencrypted**, the invented records | readable; the key is valid for this practice review only and is deleted with it |
 | `erhalten/<ID>/`, `bibliothek/<ID>/` (from 0.6.1) | full texts the owner sent as a file; an unpacked Citavi archive | PDF; Citavi project with attachments | what the PDFs and the project contain | readable |
 
 In addition, the interface stores data in the system’s storage (Mac: `~/Library/WebKit/org.openreviewtool.desktop/`, Windows: `%LOCALAPPDATA%\org.openreviewtool.desktop\`, Linux: in the storage of WebKitGTK under the name of the app): only the detected keyboard layout.
@@ -44,7 +46,7 @@ An `.ortreview` is an SQLite database. Any program that can read SQLite can open
 | `record` | The records: title, **abstract**, authors, year, journal, DOI, PMID, keywords and all fields of the import file | in packages; in the reproduction package without abstract and without the other fields |
 | `import_batch` | Which file was imported when and by whom, with checksum | yes |
 | `stage_assignment` | Which records are in which stage | yes |
-| `meta` | **Only on this computer:** settings of the review (colour, prompts, archive), folder of the full texts and the shared folder (as a path), memory of the sync via the shared folder, duration of AI requests | never |
+| `meta` | **Only on this computer:** settings of the review (colour, prompts, archive), folder of the full texts and the shared folder (as a path), memory of the sync via the shared folder, duration of AI requests, for a practice review the tutorial and its state | never |
 
 The events are chained like this: the hash is SHA-256 over the event in a fixed JSON form (RFC 8785), the signature Ed25519 over this hash. Every person has chains of their own per review, one for owner actions and resolution and one per stage for their votes.
 

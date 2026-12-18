@@ -2,6 +2,8 @@
 
 **Anfangen**
 - [[Erste Schritte|Erste-Schritte]]
+- [[Lernmodul: Schnelles Review allein|Lernmodul-Schnelles-Review]]
+- [[Lernmodul: Scoping Review zu zweit|Lernmodul-Scoping-Review-zu-zweit]]
 - [[Installieren und erster Start|Installieren-und-erster-Start]]
 - [[Ein Review einrichten|Ein-Review-einrichten]]
 - [[Suche, Import und Dubletten|Suche-Import-und-Dubletten]]
@@ -32,6 +34,8 @@
 
 **Getting started**
 - [[First steps|First-steps]]
+- [[Tutorial: Quick review on your own|Tutorial-Quick-review]]
+- [[Tutorial: Scoping review for two|Tutorial-Scoping-review-for-two]]
 - [[Installing and first start|Installing-and-first-start]]
 - [[Setting up a review|Setting-up-a-review]]
 - [[Search, import and duplicates|Search-import-and-duplicates]]

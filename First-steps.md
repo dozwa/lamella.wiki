@@ -9,6 +9,8 @@
 
 Is a word unclear to you? The [[Glossary|Glossary]] gives every term of the app in one sentence.
 
+**Rather do it yourself than look at it?** The app's two tutorials lead you step by step through a small review of your own: [[Quick review on your own|Tutorial-Quick-review]] (20 minutes) and [[Scoping review for two|Tutorial-Scoping-review-for-two]] (35 minutes, also on your own with a practice partner). From version 0.7.0 you find them on the start page under “Learn”.
+
 ## Before you start
 
 You need the app and an identity, that is, your name and a key. Both take a minute: [[Installing and first start|Installing-and-first-start]].

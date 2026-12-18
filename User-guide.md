@@ -10,7 +10,7 @@ Lamella is an app for Mac, Windows and Linux for screening and extraction in sco
 > - **No server, no account.** Every person has the app and their own copy of the review. Decisions travel as files or through a shared folder.
 > - **Every decision is signed** and cannot be changed afterwards, only replaced by a new one.
 > - **The workflow comes from a template** (JBI Scoping Review, Systematic review, Rapid Review and others). It consists of steps, the stations; a station only opens once the previous one passes its check.
-> - **New here?** First [[Installing and first start|Installing-and-first-start]], then the guided tour [[First steps|First-steps]] with the example reviews. The [[Glossary|Glossary]] explains unfamiliar words.
+> - **New here?** First [[Installing and first start|Installing-and-first-start]], then the tutorial [[Quick review on your own|Tutorial-Quick-review]] (from version 0.7.0), in which you carry out a small review yourself, or the guided tour [[First steps|First-steps]] with finished examples. The [[Glossary|Glossary]] explains unfamiliar words.
 
 ![The overview with your own reviews](images/en/uebersicht.png)
 
@@ -20,6 +20,8 @@ Lamella is an app for Mac, Windows and Linux for screening and extraction in sco
 |---|---|
 | install the app and create my identity | [[Installing and first start|Installing-and-first-start]] |
 | get to know Lamella with an example | [[First steps|First-steps]] |
+| play through a small review myself (20 minutes, from version 0.7.0) | [[Tutorial: Quick review on your own|Tutorial-Quick-review]] |
+| practise working as a pair, even on my own (from version 0.7.0) | [[Tutorial: Scoping review for two|Tutorial-Scoping-review-for-two]] |
 | create and set up a review | [[Setting up a review|Setting-up-a-review]] |
 | record the search, read in hits, resolve duplicates | [[Search, import and duplicates|Search-import-and-duplicates]] |
 | screen titles and abstracts or full texts | [[Screening|Screening-records]] |
